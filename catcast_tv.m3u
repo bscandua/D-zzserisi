@@ -1,4 +1,16 @@
 #EXTM3U
+#EXTINF:-1 tvg-id="54442" tvg-name="KN MUSİC TV" tvg-logo="https://img.catcast.tv/uploads/07122026/logos/54442-6b16f7311e646.png" group-title="Sayfa 1",KN MUSİC TV
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36
+#EXTVLCOPT:http-referer=https://catcast.tv/
+https://example.com/?id=kn-musctv.m3u8
+#EXTINF:-1 tvg-id="54441" tvg-name="amc azerbaijan" tvg-logo="https://catcast.tv/assets/no-logo.svg" group-title="Sayfa 1",amc azerbaijan
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36
+#EXTVLCOPT:http-referer=https://catcast.tv/
+https://example.com/?id=amc-azerbaijan.m3u8
+#EXTINF:-1 tvg-id="54440" tvg-name="Cori's Testing Channel" tvg-logo="https://catcast.tv/assets/no-logo.svg" group-title="Sayfa 1",Cori's Testing Channel
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36
+#EXTVLCOPT:http-referer=https://catcast.tv/
+https://example.com/?id=coritests.m3u8
 #EXTINF:-1 tvg-id="54439" tvg-name="Mehzamtv" tvg-logo="https://catcast.tv/assets/no-logo.svg" group-title="Sayfa 1",Mehzamtv
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36
 #EXTVLCOPT:http-referer=https://catcast.tv/
@@ -19,10 +31,6 @@ https://example.com/?id=max-tv.m3u8
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36
 #EXTVLCOPT:http-referer=https://catcast.tv/
 https://example.com/?id=1vf27.m3u8
-#EXTINF:-1 tvg-id="54434" tvg-name="esmatv2" tvg-logo="https://catcast.tv/assets/no-logo.svg" group-title="Sayfa 1",esmatv2
-#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36
-#EXTVLCOPT:http-referer=https://catcast.tv/
-https://example.com/?id=esmatv2.m3u8
 #EXTINF:-1 tvg-id="54433" tvg-name="Yoyo Europe" tvg-logo="https://img.catcast.tv/uploads/04122026/logos/54433-6b12e3732d966.png" group-title="Sayfa 1",Yoyo Europe
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36
 #EXTVLCOPT:http-referer=https://catcast.tv/
@@ -87,11 +95,11 @@ https://example.com/?id=Londar.m3u8
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36
 #EXTVLCOPT:http-referer=https://catcast.tv/
 https://example.com/?id=lumieretv.m3u8
-#EXTINF:-1 tvg-id="54416" tvg-name="MiXX IPTV" tvg-logo="https://catcast.tv/assets/no-logo.svg" group-title="Sayfa 1",MiXX IPTV
+#EXTINF:-1 tvg-id="54416" tvg-name="MiXX IPTV" tvg-logo="https://catcast.tv/assets/no-logo.svg" group-title="Sayfa 2",MiXX IPTV
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36
 #EXTVLCOPT:http-referer=https://catcast.tv/
 https://example.com/?id=MiXXTV.m3u8
-#EXTINF:-1 tvg-id="54415" tvg-name="Грин" tvg-logo="https://catcast.tv/assets/no-logo.svg" group-title="Sayfa 1",Грин
+#EXTINF:-1 tvg-id="54415" tvg-name="Грин" tvg-logo="https://catcast.tv/assets/no-logo.svg" group-title="Sayfa 2",Грин
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36
 #EXTVLCOPT:http-referer=https://catcast.tv/
 https://example.com/?id=green.m3u8
@@ -143,10 +151,6 @@ https://example.com/?id=gorod-24.m3u8
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36
 #EXTVLCOPT:http-referer=https://catcast.tv/
 https://example.com/?id=мегаtv.m3u8
-#EXTINF:-1 tvg-id="54402" tvg-name="diginet" tvg-logo="https://catcast.tv/assets/no-logo.svg" group-title="Sayfa 2",diginet
-#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36
-#EXTVLCOPT:http-referer=https://catcast.tv/
-https://example.com/?id=diginet.m3u8
 #EXTINF:-1 tvg-id="54401" tvg-name="Tnt Fake" tvg-logo="https://catcast.tv/assets/no-logo.svg" group-title="Sayfa 2",Tnt Fake
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36
 #EXTVLCOPT:http-referer=https://catcast.tv/
@@ -187,7 +191,7 @@ https://example.com/?id=нтв-мирканал.m3u8
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36
 #EXTVLCOPT:http-referer=https://catcast.tv/
 https://example.com/?id=bridgedance.m3u8
-#EXTINF:-1 tvg-id="54390" tvg-name="BRIDGE DANCE" tvg-logo="https://catcast.tv/assets/no-logo.svg" group-title="Sayfa 2",BRIDGE DANCE
+#EXTINF:-1 tvg-id="54390" tvg-name="BRIDGE DANCE" tvg-logo="https://catcast.tv/assets/no-logo.svg" group-title="Sayfa 3",BRIDGE DANCE
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36
 #EXTVLCOPT:http-referer=https://catcast.tv/
 https://example.com/?id=bridge-dance.m3u8
@@ -215,10 +219,6 @@ https://example.com/?id=w3.m3u8
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36
 #EXTVLCOPT:http-referer=https://catcast.tv/
 https://example.com/?id=rtvi.m3u8
-#EXTINF:-1 tvg-id="54382" tvg-name="esmatv" tvg-logo="https://catcast.tv/assets/no-logo.svg" group-title="Sayfa 3",esmatv
-#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36
-#EXTVLCOPT:http-referer=https://catcast.tv/
-https://example.com/?id=esmatv.m3u8
 #EXTINF:-1 tvg-id="54381" tvg-name="Мемы коллекция" tvg-logo="https://catcast.tv/assets/no-logo.svg" group-title="Sayfa 3",Мемы коллекция
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36
 #EXTVLCOPT:http-referer=https://catcast.tv/
