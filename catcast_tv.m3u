@@ -1,4 +1,16 @@
 #EXTM3U
+#EXTINF:-1 tvg-id="54449" tvg-name="esmatv" tvg-logo="https://catcast.tv/assets/no-logo.svg" group-title="Sayfa 1",esmatv
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36
+#EXTVLCOPT:http-referer=https://catcast.tv/
+https://example.com/?id=esmatv.m3u8
+#EXTINF:-1 tvg-id="54448" tvg-name="VA Music" tvg-logo="https://img.catcast.tv/uploads/10122026/logos/54448-6b1a32791bbaa.png" group-title="Sayfa 1",VA Music
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36
+#EXTVLCOPT:http-referer=https://catcast.tv/
+https://example.com/?id=vamusic.m3u8
+#EXTINF:-1 tvg-id="54447" tvg-name="ТелеНяня (HD)" tvg-logo="https://img.catcast.tv/uploads/09122026/logos/54447-6b19796784078.png" group-title="Sayfa 1",ТелеНяня (HD)
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36
+#EXTVLCOPT:http-referer=https://catcast.tv/
+https://example.com/?id=теленяня-HD.m3u8
 #EXTINF:-1 tvg-id="54446" tvg-name="ElksinaTube+" tvg-logo="https://img.catcast.tv/uploads/09122026/logos/54446-6b190e35487af.jpg" group-title="Sayfa 1",ElksinaTube+
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36
 #EXTVLCOPT:http-referer=https://catcast.tv/
@@ -83,15 +95,15 @@ https://example.com/?id=drunmcd-radioрусский.m3u8
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36
 #EXTVLCOPT:http-referer=https://catcast.tv/
 https://example.com/?id=gmctv.m3u8
-#EXTINF:-1 tvg-id="54422" tvg-name="иВан и внучки" tvg-logo="https://catcast.tv/assets/no-logo.svg" group-title="Sayfa 1",иВан и внучки
+#EXTINF:-1 tvg-id="54422" tvg-name="иВан и внучки" tvg-logo="https://catcast.tv/assets/no-logo.svg" group-title="Sayfa 2",иВан и внучки
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36
 #EXTVLCOPT:http-referer=https://catcast.tv/
 https://example.com/?id=иван-ивнучки.m3u8
-#EXTINF:-1 tvg-id="54421" tvg-name="MiXX" tvg-logo="https://catcast.tv/assets/no-logo.svg" group-title="Sayfa 1",MiXX
+#EXTINF:-1 tvg-id="54421" tvg-name="MiXX" tvg-logo="https://catcast.tv/assets/no-logo.svg" group-title="Sayfa 2",MiXX
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36
 #EXTVLCOPT:http-referer=https://catcast.tv/
 https://example.com/?id=MiXXchannel.m3u8
-#EXTINF:-1 tvg-id="54420" tvg-name="BlackerTV" tvg-logo="https://catcast.tv/assets/no-logo.svg" group-title="Sayfa 1",BlackerTV
+#EXTINF:-1 tvg-id="54420" tvg-name="BlackerTV" tvg-logo="https://catcast.tv/assets/no-logo.svg" group-title="Sayfa 2",BlackerTV
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36
 #EXTVLCOPT:http-referer=https://catcast.tv/
 https://example.com/?id=blackertv.m3u8
@@ -179,15 +191,15 @@ https://example.com/?id=starer-tv.m3u8
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36
 #EXTVLCOPT:http-referer=https://catcast.tv/
 https://example.com/?id=solara.m3u8
-#EXTINF:-1 tvg-id="54397" tvg-name="Verve Europe" tvg-logo="https://img.catcast.tv/uploads/28112026/logos/54397-6b0a98a49f221.png" group-title="Sayfa 2",Verve Europe
+#EXTINF:-1 tvg-id="54397" tvg-name="Verve Europe" tvg-logo="https://img.catcast.tv/uploads/28112026/logos/54397-6b0a98a49f221.png" group-title="Sayfa 3",Verve Europe
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36
 #EXTVLCOPT:http-referer=https://catcast.tv/
 https://example.com/?id=verve.m3u8
-#EXTINF:-1 tvg-id="54396" tvg-name="Wondr Europe" tvg-logo="https://img.catcast.tv/uploads/28112026/logos/54396-6b0a9701c4072.png" group-title="Sayfa 2",Wondr Europe
+#EXTINF:-1 tvg-id="54396" tvg-name="Wondr Europe" tvg-logo="https://img.catcast.tv/uploads/28112026/logos/54396-6b0a9701c4072.png" group-title="Sayfa 3",Wondr Europe
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36
 #EXTVLCOPT:http-referer=https://catcast.tv/
 https://example.com/?id=wondr.m3u8
-#EXTINF:-1 tvg-id="54395" tvg-name="Quant Europe" tvg-logo="https://img.catcast.tv/uploads/28112026/logos/54395-6b0a953eafc4f.png" group-title="Sayfa 2",Quant Europe
+#EXTINF:-1 tvg-id="54395" tvg-name="Quant Europe" tvg-logo="https://img.catcast.tv/uploads/28112026/logos/54395-6b0a953eafc4f.png" group-title="Sayfa 3",Quant Europe
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36
 #EXTVLCOPT:http-referer=https://catcast.tv/
 https://example.com/?id=quant.m3u8
@@ -275,15 +287,15 @@ https://example.com/?id=nprrussia.m3u8
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36
 #EXTVLCOPT:http-referer=https://catcast.tv/
 https://example.com/?id=goodzone.m3u8
-#EXTINF:-1 tvg-id="54368" tvg-name="MineZilla Tv Cool" tvg-logo="https://img.catcast.tv/uploads/21112026/logos/54368-6b01cf865d1ff.png" group-title="Sayfa 3",MineZilla Tv Cool
+#EXTINF:-1 tvg-id="54368" tvg-name="MineZilla Tv Cool" tvg-logo="https://img.catcast.tv/uploads/21112026/logos/54368-6b01cf865d1ff.png" group-title="Sayfa 4",MineZilla Tv Cool
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36
 #EXTVLCOPT:http-referer=https://catcast.tv/
 https://example.com/?id=minezilla-tvcool.m3u8
-#EXTINF:-1 tvg-id="54366" tvg-name="Мультсимба ТВ" tvg-logo="https://catcast.tv/assets/no-logo.svg" group-title="Sayfa 3",Мультсимба ТВ
+#EXTINF:-1 tvg-id="54366" tvg-name="Мультсимба ТВ" tvg-logo="https://catcast.tv/assets/no-logo.svg" group-title="Sayfa 4",Мультсимба ТВ
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36
 #EXTVLCOPT:http-referer=https://catcast.tv/
 https://example.com/?id=мультсимба-тв.m3u8
-#EXTINF:-1 tvg-id="54365" tvg-name="DRUNMCD Radio (English)" tvg-logo="https://img.catcast.tv/uploads/21112026/logos/54365-6b0143e90e914.png" group-title="Sayfa 3",DRUNMCD Radio (English)
+#EXTINF:-1 tvg-id="54365" tvg-name="DRUNMCD Radio (English)" tvg-logo="https://img.catcast.tv/uploads/21112026/logos/54365-6b0143e90e914.png" group-title="Sayfa 4",DRUNMCD Radio (English)
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36
 #EXTVLCOPT:http-referer=https://catcast.tv/
 https://example.com/?id=drunmcd-radioenglish.m3u8
@@ -371,15 +383,15 @@ https://example.com/?id=7junior-czechrepublic.m3u8
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36
 #EXTVLCOPT:http-referer=https://catcast.tv/
 https://example.com/?id=7junior-slovakia.m3u8
-#EXTINF:-1 tvg-id="54342" tvg-name="7Junior Slovenia" tvg-logo="https://img.catcast.tv/uploads/18112026/logos/54342-6afde9bd9a541.png" group-title="Sayfa 4",7Junior Slovenia
+#EXTINF:-1 tvg-id="54342" tvg-name="7Junior Slovenia" tvg-logo="https://img.catcast.tv/uploads/18112026/logos/54342-6afde9bd9a541.png" group-title="Sayfa 5",7Junior Slovenia
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36
 #EXTVLCOPT:http-referer=https://catcast.tv/
 https://example.com/?id=7junior-slovenia.m3u8
-#EXTINF:-1 tvg-id="54341" tvg-name="7Junior Italy" tvg-logo="https://catcast.tv/assets/no-logo.svg" group-title="Sayfa 4",7Junior Italy
+#EXTINF:-1 tvg-id="54341" tvg-name="7Junior Italy" tvg-logo="https://catcast.tv/assets/no-logo.svg" group-title="Sayfa 5",7Junior Italy
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36
 #EXTVLCOPT:http-referer=https://catcast.tv/
 https://example.com/?id=7junior-italy.m3u8
-#EXTINF:-1 tvg-id="54340" tvg-name="7Junior Hungary" tvg-logo="https://catcast.tv/assets/no-logo.svg" group-title="Sayfa 4",7Junior Hungary
+#EXTINF:-1 tvg-id="54340" tvg-name="7Junior Hungary" tvg-logo="https://catcast.tv/assets/no-logo.svg" group-title="Sayfa 5",7Junior Hungary
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36
 #EXTVLCOPT:http-referer=https://catcast.tv/
 https://example.com/?id=7junior-hungary.m3u8
@@ -467,15 +479,15 @@ https://example.com/?id=detektiv.m3u8
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36
 #EXTVLCOPT:http-referer=https://catcast.tv/
 https://example.com/?id=aplodismenty.m3u8
-#EXTINF:-1 tvg-id="54318" tvg-name="Sony Movie Channel" tvg-logo="https://catcast.tv/assets/no-logo.svg" group-title="Sayfa 5",Sony Movie Channel
+#EXTINF:-1 tvg-id="54318" tvg-name="Sony Movie Channel" tvg-logo="https://catcast.tv/assets/no-logo.svg" group-title="Sayfa 6",Sony Movie Channel
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36
 #EXTVLCOPT:http-referer=https://catcast.tv/
 https://example.com/?id=sony-moviechannel.m3u8
-#EXTINF:-1 tvg-id="54317" tvg-name="ДЭН" tvg-logo="https://catcast.tv/assets/no-logo.svg" group-title="Sayfa 5",ДЭН
+#EXTINF:-1 tvg-id="54317" tvg-name="ДЭН" tvg-logo="https://catcast.tv/assets/no-logo.svg" group-title="Sayfa 6",ДЭН
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36
 #EXTVLCOPT:http-referer=https://catcast.tv/
 https://example.com/?id=den.m3u8
-#EXTINF:-1 tvg-id="54316" tvg-name="Первый охранник" tvg-logo="https://catcast.tv/assets/no-logo.svg" group-title="Sayfa 5",Первый охранник
+#EXTINF:-1 tvg-id="54316" tvg-name="Первый охранник" tvg-logo="https://catcast.tv/assets/no-logo.svg" group-title="Sayfa 6",Первый охранник
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36
 #EXTVLCOPT:http-referer=https://catcast.tv/
 https://example.com/?id=pervyi-okhranik.m3u8
@@ -563,15 +575,15 @@ https://example.com/?id=kinojam4.m3u8
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36
 #EXTVLCOPT:http-referer=https://catcast.tv/
 https://example.com/?id=unian3.m3u8
-#EXTINF:-1 tvg-id="54294" tvg-name="Love TV (СМГ)" tvg-logo="https://catcast.tv/assets/no-logo.svg" group-title="Sayfa 6",Love TV (СМГ)
+#EXTINF:-1 tvg-id="54294" tvg-name="Love TV (СМГ)" tvg-logo="https://catcast.tv/assets/no-logo.svg" group-title="Sayfa 7",Love TV (СМГ)
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36
 #EXTVLCOPT:http-referer=https://catcast.tv/
 https://example.com/?id=lovetv.m3u8
-#EXTINF:-1 tvg-id="54293" tvg-name="Инфоканал MCM" tvg-logo="https://catcast.tv/assets/no-logo.svg" group-title="Sayfa 6",Инфоканал MCM
+#EXTINF:-1 tvg-id="54293" tvg-name="Инфоканал MCM" tvg-logo="https://catcast.tv/assets/no-logo.svg" group-title="Sayfa 7",Инфоканал MCM
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36
 #EXTVLCOPT:http-referer=https://catcast.tv/
 https://example.com/?id=mcminfokanal.m3u8
-#EXTINF:-1 tvg-id="54292" tvg-name="ТВ 18+" tvg-logo="https://catcast.tv/assets/no-logo.svg" group-title="Sayfa 6",ТВ 18+
+#EXTINF:-1 tvg-id="54292" tvg-name="ТВ 18+" tvg-logo="https://catcast.tv/assets/no-logo.svg" group-title="Sayfa 7",ТВ 18+
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36
 #EXTVLCOPT:http-referer=https://catcast.tv/
 https://example.com/?id=tv18plus.m3u8
@@ -659,15 +671,15 @@ https://example.com/?id=rusrock-tv.m3u8
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36
 #EXTVLCOPT:http-referer=https://catcast.tv/
 https://example.com/?id=грувитрендйоу.m3u8
-#EXTINF:-1 tvg-id="54269" tvg-name="ОНТ Медиа" tvg-logo="https://catcast.tv/assets/no-logo.svg" group-title="Sayfa 7",ОНТ Медиа
+#EXTINF:-1 tvg-id="54269" tvg-name="ОНТ Медиа" tvg-logo="https://catcast.tv/assets/no-logo.svg" group-title="Sayfa 8",ОНТ Медиа
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36
 #EXTVLCOPT:http-referer=https://catcast.tv/
 https://example.com/?id=онт-медиа.m3u8
-#EXTINF:-1 tvg-id="54268" tvg-name="BIG BANANA" tvg-logo="https://catcast.tv/assets/no-logo.svg" group-title="Sayfa 7",BIG BANANA
+#EXTINF:-1 tvg-id="54268" tvg-name="BIG BANANA" tvg-logo="https://catcast.tv/assets/no-logo.svg" group-title="Sayfa 8",BIG BANANA
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36
 #EXTVLCOPT:http-referer=https://catcast.tv/
 https://example.com/?id=big-banana.m3u8
-#EXTINF:-1 tvg-id="54267" tvg-name="mgaction2" tvg-logo="https://catcast.tv/assets/no-logo.svg" group-title="Sayfa 7",mgaction2
+#EXTINF:-1 tvg-id="54267" tvg-name="mgaction2" tvg-logo="https://catcast.tv/assets/no-logo.svg" group-title="Sayfa 8",mgaction2
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36
 #EXTVLCOPT:http-referer=https://catcast.tv/
 https://example.com/?id=mgaction2.m3u8
@@ -755,15 +767,15 @@ https://example.com/?id=channel-71uk.m3u8
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36
 #EXTVLCOPT:http-referer=https://catcast.tv/
 https://example.com/?id=channel-7hduk.m3u8
-#EXTINF:-1 tvg-id="54237" tvg-name="Channel 7 UK" tvg-logo="https://img.catcast.tv/uploads/18112026/logos/54237-6afdeaab68ce4.jpg" group-title="Sayfa 8",Channel 7 UK
+#EXTINF:-1 tvg-id="54237" tvg-name="Channel 7 UK" tvg-logo="https://img.catcast.tv/uploads/18112026/logos/54237-6afdeaab68ce4.jpg" group-title="Sayfa 9",Channel 7 UK
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36
 #EXTVLCOPT:http-referer=https://catcast.tv/
 https://example.com/?id=channel-7uk.m3u8
-#EXTINF:-1 tvg-id="54236" tvg-name="МытищиТВ" tvg-logo="https://catcast.tv/assets/no-logo.svg" group-title="Sayfa 8",МытищиТВ
+#EXTINF:-1 tvg-id="54236" tvg-name="МытищиТВ" tvg-logo="https://catcast.tv/assets/no-logo.svg" group-title="Sayfa 9",МытищиТВ
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36
 #EXTVLCOPT:http-referer=https://catcast.tv/
 https://example.com/?id=mytyshtv.m3u8
-#EXTINF:-1 tvg-id="54234" tvg-name="Максунт ТВ" tvg-logo="https://catcast.tv/assets/no-logo.svg" group-title="Sayfa 8",Максунт ТВ
+#EXTINF:-1 tvg-id="54234" tvg-name="Максунт ТВ" tvg-logo="https://catcast.tv/assets/no-logo.svg" group-title="Sayfa 9",Максунт ТВ
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36
 #EXTVLCOPT:http-referer=https://catcast.tv/
 https://example.com/?id=максунт-тв-687.m3u8
@@ -851,15 +863,15 @@ https://example.com/?id=channel-7southafrica.m3u8
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36
 #EXTVLCOPT:http-referer=https://catcast.tv/
 https://example.com/?id=channel-7sweden.m3u8
-#EXTINF:-1 tvg-id="54212" tvg-name="Channel 7 Denmark" tvg-logo="https://catcast.tv/assets/no-logo.svg" group-title="Sayfa 9",Channel 7 Denmark
+#EXTINF:-1 tvg-id="54212" tvg-name="Channel 7 Denmark" tvg-logo="https://catcast.tv/assets/no-logo.svg" group-title="Sayfa 10",Channel 7 Denmark
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36
 #EXTVLCOPT:http-referer=https://catcast.tv/
 https://example.com/?id=channel-7denmark.m3u8
-#EXTINF:-1 tvg-id="54211" tvg-name="Channel 7 Norway" tvg-logo="https://catcast.tv/assets/no-logo.svg" group-title="Sayfa 9",Channel 7 Norway
+#EXTINF:-1 tvg-id="54211" tvg-name="Channel 7 Norway" tvg-logo="https://catcast.tv/assets/no-logo.svg" group-title="Sayfa 10",Channel 7 Norway
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36
 #EXTVLCOPT:http-referer=https://catcast.tv/
 https://example.com/?id=channel-7norway.m3u8
-#EXTINF:-1 tvg-id="54210" tvg-name="Channel 7 Netherlands" tvg-logo="https://catcast.tv/assets/no-logo.svg" group-title="Sayfa 9",Channel 7 Netherlands
+#EXTINF:-1 tvg-id="54210" tvg-name="Channel 7 Netherlands" tvg-logo="https://catcast.tv/assets/no-logo.svg" group-title="Sayfa 10",Channel 7 Netherlands
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36
 #EXTVLCOPT:http-referer=https://catcast.tv/
 https://example.com/?id=channel-7netherlands.m3u8
@@ -947,15 +959,15 @@ https://example.com/?id=cocиte-xyиуmcdmeиaivlc267676.m3u8
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36
 #EXTVLCOPT:http-referer=https://catcast.tv/
 https://example.com/?id=cocиte-xyиуmcdmeиaivlc2676.m3u8
-#EXTINF:-1 tvg-id="54184" tvg-name="COCИTE XYИ У @mcdme и @aivlc2 6767" tvg-logo="https://catcast.tv/assets/no-logo.svg" group-title="Sayfa 10",COCИTE XYИ У @mcdme и @aivlc2 6767
+#EXTINF:-1 tvg-id="54184" tvg-name="COCИTE XYИ У @mcdme и @aivlc2 6767" tvg-logo="https://catcast.tv/assets/no-logo.svg" group-title="Sayfa 11",COCИTE XYИ У @mcdme и @aivlc2 6767
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36
 #EXTVLCOPT:http-referer=https://catcast.tv/
 https://example.com/?id=cocиte-xyиуmcdmeиaivlc26767.m3u8
-#EXTINF:-1 tvg-id="54183" tvg-name="COCИTE XYИ У @mcdme и @aivlc2 67" tvg-logo="https://catcast.tv/assets/no-logo.svg" group-title="Sayfa 10",COCИTE XYИ У @mcdme и @aivlc2 67
+#EXTINF:-1 tvg-id="54183" tvg-name="COCИTE XYИ У @mcdme и @aivlc2 67" tvg-logo="https://catcast.tv/assets/no-logo.svg" group-title="Sayfa 11",COCИTE XYИ У @mcdme и @aivlc2 67
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36
 #EXTVLCOPT:http-referer=https://catcast.tv/
 https://example.com/?id=cocиte-xyиуmcdmeиaivlc267.m3u8
-#EXTINF:-1 tvg-id="54182" tvg-name="COCИTE XYИ У @mcdme и @aivlc2 24030" tvg-logo="https://catcast.tv/assets/no-logo.svg" group-title="Sayfa 10",COCИTE XYИ У @mcdme и @aivlc2 24030
+#EXTINF:-1 tvg-id="54182" tvg-name="COCИTE XYИ У @mcdme и @aivlc2 24030" tvg-logo="https://catcast.tv/assets/no-logo.svg" group-title="Sayfa 11",COCИTE XYИ У @mcdme и @aivlc2 24030
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36
 #EXTVLCOPT:http-referer=https://catcast.tv/
 https://example.com/?id=cocиte-xyиуmcdmeиaivlc224030.m3u8
@@ -1043,15 +1055,15 @@ https://example.com/?id=cocитe-xyиymcdme12.m3u8
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36
 #EXTVLCOPT:http-referer=https://catcast.tv/
 https://example.com/?id=countryvisiontv.m3u8
-#EXTINF:-1 tvg-id="54160" tvg-name="Пэнсил ТБ" tvg-logo="https://catcast.tv/assets/no-logo.svg" group-title="Sayfa 11",Пэнсил ТБ
+#EXTINF:-1 tvg-id="54160" tvg-name="Пэнсил ТБ" tvg-logo="https://catcast.tv/assets/no-logo.svg" group-title="Sayfa 12",Пэнсил ТБ
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36
 #EXTVLCOPT:http-referer=https://catcast.tv/
 https://example.com/?id=пэнсил-тб.m3u8
-#EXTINF:-1 tvg-id="54159" tvg-name="SmartBuy Music Hit" tvg-logo="https://catcast.tv/assets/no-logo.svg" group-title="Sayfa 11",SmartBuy Music Hit
+#EXTINF:-1 tvg-id="54159" tvg-name="SmartBuy Music Hit" tvg-logo="https://catcast.tv/assets/no-logo.svg" group-title="Sayfa 12",SmartBuy Music Hit
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36
 #EXTVLCOPT:http-referer=https://catcast.tv/
 https://example.com/?id=smartbuy-musichit.m3u8
-#EXTINF:-1 tvg-id="54157" tvg-name="Phoenix TV Советское" tvg-logo="https://catcast.tv/assets/no-logo.svg" group-title="Sayfa 11",Phoenix TV Советское
+#EXTINF:-1 tvg-id="54157" tvg-name="Phoenix TV Советское" tvg-logo="https://catcast.tv/assets/no-logo.svg" group-title="Sayfa 12",Phoenix TV Советское
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36
 #EXTVLCOPT:http-referer=https://catcast.tv/
 https://example.com/?id=sovietkino.m3u8
@@ -1139,15 +1151,15 @@ https://example.com/?id=кипилл-мир.m3u8
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36
 #EXTVLCOPT:http-referer=https://catcast.tv/
 https://example.com/?id=секс-санфисойчеховой.m3u8
-#EXTINF:-1 tvg-id="54127" tvg-name="СТБ" tvg-logo="https://catcast.tv/assets/no-logo.svg" group-title="Sayfa 12",СТБ
+#EXTINF:-1 tvg-id="54127" tvg-name="СТБ" tvg-logo="https://catcast.tv/assets/no-logo.svg" group-title="Sayfa 13",СТБ
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36
 #EXTVLCOPT:http-referer=https://catcast.tv/
 https://example.com/?id=стб.m3u8
-#EXTINF:-1 tvg-id="54126" tvg-name="Yansıma Muzik- tv - slow" tvg-logo="https://catcast.tv/assets/no-logo.svg" group-title="Sayfa 12",Yansıma Muzik- tv - slow
+#EXTINF:-1 tvg-id="54126" tvg-name="Yansıma Muzik- tv - slow" tvg-logo="https://catcast.tv/assets/no-logo.svg" group-title="Sayfa 13",Yansıma Muzik- tv - slow
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36
 #EXTVLCOPT:http-referer=https://catcast.tv/
 https://example.com/?id=yansma-muzik-tv-slow.m3u8
-#EXTINF:-1 tvg-id="54125" tvg-name="ашомиТ ТВ" tvg-logo="https://catcast.tv/assets/no-logo.svg" group-title="Sayfa 12",ашомиТ ТВ
+#EXTINF:-1 tvg-id="54125" tvg-name="ашомиТ ТВ" tvg-logo="https://catcast.tv/assets/no-logo.svg" group-title="Sayfa 13",ашомиТ ТВ
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36
 #EXTVLCOPT:http-referer=https://catcast.tv/
 https://example.com/?id=ашомит-тв.m3u8
@@ -1235,15 +1247,15 @@ https://example.com/?id=prototv-.m3u8
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36
 #EXTVLCOPT:http-referer=https://catcast.tv/
 https://example.com/?id=mtv-rofls.m3u8
-#EXTINF:-1 tvg-id="54089" tvg-name="Детский Первый" tvg-logo="https://img.catcast.tv/uploads/18102026/logos/54089-6ad4994f1d319.png" group-title="Sayfa 13",Детский Первый
+#EXTINF:-1 tvg-id="54089" tvg-name="Детский Первый" tvg-logo="https://img.catcast.tv/uploads/18102026/logos/54089-6ad4994f1d319.png" group-title="Sayfa 14",Детский Первый
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36
 #EXTVLCOPT:http-referer=https://catcast.tv/
 https://example.com/?id=детский-первый.m3u8
-#EXTINF:-1 tvg-id="54088" tvg-name="Мультики" tvg-logo="https://catcast.tv/assets/no-logo.svg" group-title="Sayfa 13",Мультики
+#EXTINF:-1 tvg-id="54088" tvg-name="Мультики" tvg-logo="https://catcast.tv/assets/no-logo.svg" group-title="Sayfa 14",Мультики
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36
 #EXTVLCOPT:http-referer=https://catcast.tv/
 https://example.com/?id=Foi.m3u8
-#EXTINF:-1 tvg-id="54087" tvg-name="Г+Г" tvg-logo="https://img.catcast.tv/uploads/18112026/logos/54087-6afd7c862a17c.png" group-title="Sayfa 13",Г+Г
+#EXTINF:-1 tvg-id="54087" tvg-name="Г+Г" tvg-logo="https://img.catcast.tv/uploads/18112026/logos/54087-6afd7c862a17c.png" group-title="Sayfa 14",Г+Г
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36
 #EXTVLCOPT:http-referer=https://catcast.tv/
 https://example.com/?id=hplush.m3u8
@@ -1331,15 +1343,15 @@ https://example.com/?id=join_discord_gg_aivlc2_-wj1ki1.m3u8
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36
 #EXTVLCOPT:http-referer=https://catcast.tv/
 https://example.com/?id=join_discord_gg_aivlc2_-1qr0yw.m3u8
-#EXTINF:-1 tvg-id="54061" tvg-name="join_discord_gg_aivlc2__egw6wv" tvg-logo="https://catcast.tv/assets/no-logo.svg" group-title="Sayfa 14",join_discord_gg_aivlc2__egw6wv
+#EXTINF:-1 tvg-id="54061" tvg-name="join_discord_gg_aivlc2__egw6wv" tvg-logo="https://catcast.tv/assets/no-logo.svg" group-title="Sayfa 15",join_discord_gg_aivlc2__egw6wv
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36
 #EXTVLCOPT:http-referer=https://catcast.tv/
 https://example.com/?id=join_discord_gg_aivlc2_-egw6wv.m3u8
-#EXTINF:-1 tvg-id="54060" tvg-name="join_discord_gg_aivlc2__4bh80u" tvg-logo="https://catcast.tv/assets/no-logo.svg" group-title="Sayfa 14",join_discord_gg_aivlc2__4bh80u
+#EXTINF:-1 tvg-id="54060" tvg-name="join_discord_gg_aivlc2__4bh80u" tvg-logo="https://catcast.tv/assets/no-logo.svg" group-title="Sayfa 15",join_discord_gg_aivlc2__4bh80u
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36
 #EXTVLCOPT:http-referer=https://catcast.tv/
 https://example.com/?id=join_discord_gg_aivlc2_-4bh80u.m3u8
-#EXTINF:-1 tvg-id="54059" tvg-name="join_discord_gg_aivlc2__g9dkas" tvg-logo="https://catcast.tv/assets/no-logo.svg" group-title="Sayfa 14",join_discord_gg_aivlc2__g9dkas
+#EXTINF:-1 tvg-id="54059" tvg-name="join_discord_gg_aivlc2__g9dkas" tvg-logo="https://catcast.tv/assets/no-logo.svg" group-title="Sayfa 15",join_discord_gg_aivlc2__g9dkas
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36
 #EXTVLCOPT:http-referer=https://catcast.tv/
 https://example.com/?id=join_discord_gg_aivlc2_-g9dkas.m3u8
@@ -1427,15 +1439,15 @@ https://example.com/?id=join_discord_gg_aivlc2_-m4a9j7.m3u8
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36
 #EXTVLCOPT:http-referer=https://catcast.tv/
 https://example.com/?id=join_discord_gg_aivlc2_-de8750.m3u8
-#EXTINF:-1 tvg-id="54037" tvg-name="join_discord_gg_aivlc2__nzfgyt" tvg-logo="https://catcast.tv/assets/no-logo.svg" group-title="Sayfa 15",join_discord_gg_aivlc2__nzfgyt
+#EXTINF:-1 tvg-id="54037" tvg-name="join_discord_gg_aivlc2__nzfgyt" tvg-logo="https://catcast.tv/assets/no-logo.svg" group-title="Sayfa 16",join_discord_gg_aivlc2__nzfgyt
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36
 #EXTVLCOPT:http-referer=https://catcast.tv/
 https://example.com/?id=join_discord_gg_aivlc2_-nzfgyt.m3u8
-#EXTINF:-1 tvg-id="54036" tvg-name="join_discord_gg_aivlc2__xhrvii" tvg-logo="https://catcast.tv/assets/no-logo.svg" group-title="Sayfa 15",join_discord_gg_aivlc2__xhrvii
+#EXTINF:-1 tvg-id="54036" tvg-name="join_discord_gg_aivlc2__xhrvii" tvg-logo="https://catcast.tv/assets/no-logo.svg" group-title="Sayfa 16",join_discord_gg_aivlc2__xhrvii
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36
 #EXTVLCOPT:http-referer=https://catcast.tv/
 https://example.com/?id=join_discord_gg_aivlc2_-xhrvii.m3u8
-#EXTINF:-1 tvg-id="54035" tvg-name="join_discord_gg_aivlc2__9or761" tvg-logo="https://catcast.tv/assets/no-logo.svg" group-title="Sayfa 15",join_discord_gg_aivlc2__9or761
+#EXTINF:-1 tvg-id="54035" tvg-name="join_discord_gg_aivlc2__9or761" tvg-logo="https://catcast.tv/assets/no-logo.svg" group-title="Sayfa 16",join_discord_gg_aivlc2__9or761
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36
 #EXTVLCOPT:http-referer=https://catcast.tv/
 https://example.com/?id=join_discord_gg_aivlc2_-9or761.m3u8
@@ -1523,15 +1535,15 @@ https://example.com/?id=join_discord_gg_aivlc2_-cvno03.m3u8
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36
 #EXTVLCOPT:http-referer=https://catcast.tv/
 https://example.com/?id=join_discord_gg_aivlc2_-iopk3i.m3u8
-#EXTINF:-1 tvg-id="54013" tvg-name="join_discord_gg_aivlc2__cw3gnj" tvg-logo="https://catcast.tv/assets/no-logo.svg" group-title="Sayfa 16",join_discord_gg_aivlc2__cw3gnj
+#EXTINF:-1 tvg-id="54013" tvg-name="join_discord_gg_aivlc2__cw3gnj" tvg-logo="https://catcast.tv/assets/no-logo.svg" group-title="Sayfa 17",join_discord_gg_aivlc2__cw3gnj
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36
 #EXTVLCOPT:http-referer=https://catcast.tv/
 https://example.com/?id=join_discord_gg_aivlc2_-cw3gnj.m3u8
-#EXTINF:-1 tvg-id="54012" tvg-name="join_discord_gg_aivlc2__vou5k6" tvg-logo="https://catcast.tv/assets/no-logo.svg" group-title="Sayfa 16",join_discord_gg_aivlc2__vou5k6
+#EXTINF:-1 tvg-id="54012" tvg-name="join_discord_gg_aivlc2__vou5k6" tvg-logo="https://catcast.tv/assets/no-logo.svg" group-title="Sayfa 17",join_discord_gg_aivlc2__vou5k6
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36
 #EXTVLCOPT:http-referer=https://catcast.tv/
 https://example.com/?id=join_discord_gg_aivlc2_-vou5k6.m3u8
-#EXTINF:-1 tvg-id="54011" tvg-name="join_discord_gg_aivlc2__mhx13f" tvg-logo="https://catcast.tv/assets/no-logo.svg" group-title="Sayfa 16",join_discord_gg_aivlc2__mhx13f
+#EXTINF:-1 tvg-id="54011" tvg-name="join_discord_gg_aivlc2__mhx13f" tvg-logo="https://catcast.tv/assets/no-logo.svg" group-title="Sayfa 17",join_discord_gg_aivlc2__mhx13f
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36
 #EXTVLCOPT:http-referer=https://catcast.tv/
 https://example.com/?id=join_discord_gg_aivlc2_-mhx13f.m3u8
@@ -1619,15 +1631,15 @@ https://example.com/?id=join_discord_gg_aivlc2_-ficfgu.m3u8
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36
 #EXTVLCOPT:http-referer=https://catcast.tv/
 https://example.com/?id=join_discord_gg_aivlc2_-i7xksu.m3u8
-#EXTINF:-1 tvg-id="53989" tvg-name="join_discord_gg_aivlc2__4oly3r" tvg-logo="https://catcast.tv/assets/no-logo.svg" group-title="Sayfa 17",join_discord_gg_aivlc2__4oly3r
+#EXTINF:-1 tvg-id="53989" tvg-name="join_discord_gg_aivlc2__4oly3r" tvg-logo="https://catcast.tv/assets/no-logo.svg" group-title="Sayfa 18",join_discord_gg_aivlc2__4oly3r
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36
 #EXTVLCOPT:http-referer=https://catcast.tv/
 https://example.com/?id=join_discord_gg_aivlc2_-4oly3r.m3u8
-#EXTINF:-1 tvg-id="53988" tvg-name="join_discord_gg_aivlc2__mizo1w" tvg-logo="https://catcast.tv/assets/no-logo.svg" group-title="Sayfa 17",join_discord_gg_aivlc2__mizo1w
+#EXTINF:-1 tvg-id="53988" tvg-name="join_discord_gg_aivlc2__mizo1w" tvg-logo="https://catcast.tv/assets/no-logo.svg" group-title="Sayfa 18",join_discord_gg_aivlc2__mizo1w
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36
 #EXTVLCOPT:http-referer=https://catcast.tv/
 https://example.com/?id=join_discord_gg_aivlc2_-mizo1w.m3u8
-#EXTINF:-1 tvg-id="53987" tvg-name="join_discord_gg_aivlc2__eo91zk" tvg-logo="https://catcast.tv/assets/no-logo.svg" group-title="Sayfa 17",join_discord_gg_aivlc2__eo91zk
+#EXTINF:-1 tvg-id="53987" tvg-name="join_discord_gg_aivlc2__eo91zk" tvg-logo="https://catcast.tv/assets/no-logo.svg" group-title="Sayfa 18",join_discord_gg_aivlc2__eo91zk
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36
 #EXTVLCOPT:http-referer=https://catcast.tv/
 https://example.com/?id=join_discord_gg_aivlc2_-eo91zk.m3u8
@@ -1715,15 +1727,15 @@ https://example.com/?id=join_discord_gg_aivlc2_-xzch5z.m3u8
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36
 #EXTVLCOPT:http-referer=https://catcast.tv/
 https://example.com/?id=join_discord_gg_aivlc2_-u0r3wh.m3u8
-#EXTINF:-1 tvg-id="53965" tvg-name="join_discord_gg_aivlc2__5otbhf" tvg-logo="https://catcast.tv/assets/no-logo.svg" group-title="Sayfa 18",join_discord_gg_aivlc2__5otbhf
+#EXTINF:-1 tvg-id="53965" tvg-name="join_discord_gg_aivlc2__5otbhf" tvg-logo="https://catcast.tv/assets/no-logo.svg" group-title="Sayfa 19",join_discord_gg_aivlc2__5otbhf
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36
 #EXTVLCOPT:http-referer=https://catcast.tv/
 https://example.com/?id=join_discord_gg_aivlc2_-5otbhf.m3u8
-#EXTINF:-1 tvg-id="53964" tvg-name="join_discord_gg_aivlc2__4wuavh" tvg-logo="https://catcast.tv/assets/no-logo.svg" group-title="Sayfa 18",join_discord_gg_aivlc2__4wuavh
+#EXTINF:-1 tvg-id="53964" tvg-name="join_discord_gg_aivlc2__4wuavh" tvg-logo="https://catcast.tv/assets/no-logo.svg" group-title="Sayfa 19",join_discord_gg_aivlc2__4wuavh
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36
 #EXTVLCOPT:http-referer=https://catcast.tv/
 https://example.com/?id=join_discord_gg_aivlc2_-4wuavh.m3u8
-#EXTINF:-1 tvg-id="53963" tvg-name="join_discord_gg_aivlc2__bsg5hq" tvg-logo="https://catcast.tv/assets/no-logo.svg" group-title="Sayfa 18",join_discord_gg_aivlc2__bsg5hq
+#EXTINF:-1 tvg-id="53963" tvg-name="join_discord_gg_aivlc2__bsg5hq" tvg-logo="https://catcast.tv/assets/no-logo.svg" group-title="Sayfa 19",join_discord_gg_aivlc2__bsg5hq
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36
 #EXTVLCOPT:http-referer=https://catcast.tv/
 https://example.com/?id=join_discord_gg_aivlc2_-bsg5hq.m3u8
@@ -1811,15 +1823,15 @@ https://example.com/?id=join_discord_gg_aivlc2_-gmpwh8.m3u8
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36
 #EXTVLCOPT:http-referer=https://catcast.tv/
 https://example.com/?id=join_discord_gg_aivlc2_-bpajvg.m3u8
-#EXTINF:-1 tvg-id="53941" tvg-name="join_discord_gg_aivlc2__zfjgr1" tvg-logo="https://catcast.tv/assets/no-logo.svg" group-title="Sayfa 19",join_discord_gg_aivlc2__zfjgr1
+#EXTINF:-1 tvg-id="53941" tvg-name="join_discord_gg_aivlc2__zfjgr1" tvg-logo="https://catcast.tv/assets/no-logo.svg" group-title="Sayfa 20",join_discord_gg_aivlc2__zfjgr1
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36
 #EXTVLCOPT:http-referer=https://catcast.tv/
 https://example.com/?id=join_discord_gg_aivlc2_-zfjgr1.m3u8
-#EXTINF:-1 tvg-id="53940" tvg-name="join_discord_gg_aivlc2__l7bbou" tvg-logo="https://catcast.tv/assets/no-logo.svg" group-title="Sayfa 19",join_discord_gg_aivlc2__l7bbou
+#EXTINF:-1 tvg-id="53940" tvg-name="join_discord_gg_aivlc2__l7bbou" tvg-logo="https://catcast.tv/assets/no-logo.svg" group-title="Sayfa 20",join_discord_gg_aivlc2__l7bbou
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36
 #EXTVLCOPT:http-referer=https://catcast.tv/
 https://example.com/?id=join_discord_gg_aivlc2_-l7bbou.m3u8
-#EXTINF:-1 tvg-id="53939" tvg-name="join_discord_gg_aivlc2__7y05uw" tvg-logo="https://catcast.tv/assets/no-logo.svg" group-title="Sayfa 19",join_discord_gg_aivlc2__7y05uw
+#EXTINF:-1 tvg-id="53939" tvg-name="join_discord_gg_aivlc2__7y05uw" tvg-logo="https://catcast.tv/assets/no-logo.svg" group-title="Sayfa 20",join_discord_gg_aivlc2__7y05uw
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36
 #EXTVLCOPT:http-referer=https://catcast.tv/
 https://example.com/?id=join_discord_gg_aivlc2_-7y05uw.m3u8
@@ -1907,15 +1919,15 @@ https://example.com/?id=join_discord_gg_aivlc2_-b7zejf.m3u8
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36
 #EXTVLCOPT:http-referer=https://catcast.tv/
 https://example.com/?id=join_discord_gg_aivlc2_-jdenwk.m3u8
-#EXTINF:-1 tvg-id="53917" tvg-name="join_discord_gg_aivlc2__u11oh8" tvg-logo="https://catcast.tv/assets/no-logo.svg" group-title="Sayfa 20",join_discord_gg_aivlc2__u11oh8
+#EXTINF:-1 tvg-id="53917" tvg-name="join_discord_gg_aivlc2__u11oh8" tvg-logo="https://catcast.tv/assets/no-logo.svg" group-title="Sayfa 21",join_discord_gg_aivlc2__u11oh8
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36
 #EXTVLCOPT:http-referer=https://catcast.tv/
 https://example.com/?id=join_discord_gg_aivlc2_-u11oh8.m3u8
-#EXTINF:-1 tvg-id="53916" tvg-name="join_discord_gg_aivlc2__53tnzi" tvg-logo="https://catcast.tv/assets/no-logo.svg" group-title="Sayfa 20",join_discord_gg_aivlc2__53tnzi
+#EXTINF:-1 tvg-id="53916" tvg-name="join_discord_gg_aivlc2__53tnzi" tvg-logo="https://catcast.tv/assets/no-logo.svg" group-title="Sayfa 21",join_discord_gg_aivlc2__53tnzi
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36
 #EXTVLCOPT:http-referer=https://catcast.tv/
 https://example.com/?id=join_discord_gg_aivlc2_-53tnzi.m3u8
-#EXTINF:-1 tvg-id="53915" tvg-name="join_discord_gg_aivlc2__taw52o" tvg-logo="https://catcast.tv/assets/no-logo.svg" group-title="Sayfa 20",join_discord_gg_aivlc2__taw52o
+#EXTINF:-1 tvg-id="53915" tvg-name="join_discord_gg_aivlc2__taw52o" tvg-logo="https://catcast.tv/assets/no-logo.svg" group-title="Sayfa 21",join_discord_gg_aivlc2__taw52o
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36
 #EXTVLCOPT:http-referer=https://catcast.tv/
 https://example.com/?id=join_discord_gg_aivlc2_-taw52o.m3u8
@@ -2003,15 +2015,15 @@ https://example.com/?id=join_discord_gg_aivlc2_-omdlxj.m3u8
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36
 #EXTVLCOPT:http-referer=https://catcast.tv/
 https://example.com/?id=join_discord_gg_aivlc2_-jd6fnd.m3u8
-#EXTINF:-1 tvg-id="53893" tvg-name="join_discord_gg_aivlc2__6x93fb" tvg-logo="https://catcast.tv/assets/no-logo.svg" group-title="Sayfa 21",join_discord_gg_aivlc2__6x93fb
+#EXTINF:-1 tvg-id="53893" tvg-name="join_discord_gg_aivlc2__6x93fb" tvg-logo="https://catcast.tv/assets/no-logo.svg" group-title="Sayfa 22",join_discord_gg_aivlc2__6x93fb
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36
 #EXTVLCOPT:http-referer=https://catcast.tv/
 https://example.com/?id=join_discord_gg_aivlc2_-6x93fb.m3u8
-#EXTINF:-1 tvg-id="53892" tvg-name="join_discord_gg_aivlc2__rujhj0" tvg-logo="https://catcast.tv/assets/no-logo.svg" group-title="Sayfa 21",join_discord_gg_aivlc2__rujhj0
+#EXTINF:-1 tvg-id="53892" tvg-name="join_discord_gg_aivlc2__rujhj0" tvg-logo="https://catcast.tv/assets/no-logo.svg" group-title="Sayfa 22",join_discord_gg_aivlc2__rujhj0
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36
 #EXTVLCOPT:http-referer=https://catcast.tv/
 https://example.com/?id=join_discord_gg_aivlc2_-rujhj0.m3u8
-#EXTINF:-1 tvg-id="53891" tvg-name="join_discord_gg_aivlc2__glht6d" tvg-logo="https://catcast.tv/assets/no-logo.svg" group-title="Sayfa 21",join_discord_gg_aivlc2__glht6d
+#EXTINF:-1 tvg-id="53891" tvg-name="join_discord_gg_aivlc2__glht6d" tvg-logo="https://catcast.tv/assets/no-logo.svg" group-title="Sayfa 22",join_discord_gg_aivlc2__glht6d
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36
 #EXTVLCOPT:http-referer=https://catcast.tv/
 https://example.com/?id=join_discord_gg_aivlc2_-glht6d.m3u8
@@ -2099,15 +2111,15 @@ https://example.com/?id=join_discord_gg_aivlc2_-oyuw5f.m3u8
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36
 #EXTVLCOPT:http-referer=https://catcast.tv/
 https://example.com/?id=join_discord_gg_aivlc2_-87vgqq.m3u8
-#EXTINF:-1 tvg-id="53869" tvg-name="join_discord_gg_aivlc2__c62mnd" tvg-logo="https://catcast.tv/assets/no-logo.svg" group-title="Sayfa 22",join_discord_gg_aivlc2__c62mnd
+#EXTINF:-1 tvg-id="53869" tvg-name="join_discord_gg_aivlc2__c62mnd" tvg-logo="https://catcast.tv/assets/no-logo.svg" group-title="Sayfa 23",join_discord_gg_aivlc2__c62mnd
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36
 #EXTVLCOPT:http-referer=https://catcast.tv/
 https://example.com/?id=join_discord_gg_aivlc2_-c62mnd.m3u8
-#EXTINF:-1 tvg-id="53868" tvg-name="join_discord_gg_aivlc2__9dnnn8" tvg-logo="https://catcast.tv/assets/no-logo.svg" group-title="Sayfa 22",join_discord_gg_aivlc2__9dnnn8
+#EXTINF:-1 tvg-id="53868" tvg-name="join_discord_gg_aivlc2__9dnnn8" tvg-logo="https://catcast.tv/assets/no-logo.svg" group-title="Sayfa 23",join_discord_gg_aivlc2__9dnnn8
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36
 #EXTVLCOPT:http-referer=https://catcast.tv/
 https://example.com/?id=join_discord_gg_aivlc2_-9dnnn8.m3u8
-#EXTINF:-1 tvg-id="53867" tvg-name="join_discord_gg_aivlc2__dj05kr" tvg-logo="https://catcast.tv/assets/no-logo.svg" group-title="Sayfa 22",join_discord_gg_aivlc2__dj05kr
+#EXTINF:-1 tvg-id="53867" tvg-name="join_discord_gg_aivlc2__dj05kr" tvg-logo="https://catcast.tv/assets/no-logo.svg" group-title="Sayfa 23",join_discord_gg_aivlc2__dj05kr
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36
 #EXTVLCOPT:http-referer=https://catcast.tv/
 https://example.com/?id=join_discord_gg_aivlc2_-dj05kr.m3u8
@@ -2195,15 +2207,15 @@ https://example.com/?id=join_discord_gg_aivlc2_-rd0b5i.m3u8
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36
 #EXTVLCOPT:http-referer=https://catcast.tv/
 https://example.com/?id=join_discord_gg_aivlc2_-spjj5g.m3u8
-#EXTINF:-1 tvg-id="53845" tvg-name="join_discord_gg_aivlc2__jhz0eq" tvg-logo="https://catcast.tv/assets/no-logo.svg" group-title="Sayfa 23",join_discord_gg_aivlc2__jhz0eq
+#EXTINF:-1 tvg-id="53845" tvg-name="join_discord_gg_aivlc2__jhz0eq" tvg-logo="https://catcast.tv/assets/no-logo.svg" group-title="Sayfa 24",join_discord_gg_aivlc2__jhz0eq
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36
 #EXTVLCOPT:http-referer=https://catcast.tv/
 https://example.com/?id=join_discord_gg_aivlc2_-jhz0eq.m3u8
-#EXTINF:-1 tvg-id="53844" tvg-name="join_discord_gg_aivlc2__nzqojt" tvg-logo="https://catcast.tv/assets/no-logo.svg" group-title="Sayfa 23",join_discord_gg_aivlc2__nzqojt
+#EXTINF:-1 tvg-id="53844" tvg-name="join_discord_gg_aivlc2__nzqojt" tvg-logo="https://catcast.tv/assets/no-logo.svg" group-title="Sayfa 24",join_discord_gg_aivlc2__nzqojt
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36
 #EXTVLCOPT:http-referer=https://catcast.tv/
 https://example.com/?id=join_discord_gg_aivlc2_-nzqojt.m3u8
-#EXTINF:-1 tvg-id="53843" tvg-name="join_discord_gg_aivlc2__l2d0wu" tvg-logo="https://catcast.tv/assets/no-logo.svg" group-title="Sayfa 23",join_discord_gg_aivlc2__l2d0wu
+#EXTINF:-1 tvg-id="53843" tvg-name="join_discord_gg_aivlc2__l2d0wu" tvg-logo="https://catcast.tv/assets/no-logo.svg" group-title="Sayfa 24",join_discord_gg_aivlc2__l2d0wu
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36
 #EXTVLCOPT:http-referer=https://catcast.tv/
 https://example.com/?id=join_discord_gg_aivlc2_-l2d0wu.m3u8
@@ -2291,15 +2303,15 @@ https://example.com/?id=join_discord_gg_aivlc2_-xqe1lt.m3u8
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36
 #EXTVLCOPT:http-referer=https://catcast.tv/
 https://example.com/?id=join_discord_gg_aivlc2_-4v1nlr.m3u8
-#EXTINF:-1 tvg-id="53821" tvg-name="join_discord_gg_aivlc2__lki2h6" tvg-logo="https://catcast.tv/assets/no-logo.svg" group-title="Sayfa 24",join_discord_gg_aivlc2__lki2h6
+#EXTINF:-1 tvg-id="53821" tvg-name="join_discord_gg_aivlc2__lki2h6" tvg-logo="https://catcast.tv/assets/no-logo.svg" group-title="Sayfa 25",join_discord_gg_aivlc2__lki2h6
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36
 #EXTVLCOPT:http-referer=https://catcast.tv/
 https://example.com/?id=join_discord_gg_aivlc2_-lki2h6.m3u8
-#EXTINF:-1 tvg-id="53820" tvg-name="join_discord_gg_aivlc2__bfzvy6" tvg-logo="https://catcast.tv/assets/no-logo.svg" group-title="Sayfa 24",join_discord_gg_aivlc2__bfzvy6
+#EXTINF:-1 tvg-id="53820" tvg-name="join_discord_gg_aivlc2__bfzvy6" tvg-logo="https://catcast.tv/assets/no-logo.svg" group-title="Sayfa 25",join_discord_gg_aivlc2__bfzvy6
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36
 #EXTVLCOPT:http-referer=https://catcast.tv/
 https://example.com/?id=join_discord_gg_aivlc2_-bfzvy6.m3u8
-#EXTINF:-1 tvg-id="53819" tvg-name="join_discord_gg_aivlc2__d0z25e" tvg-logo="https://catcast.tv/assets/no-logo.svg" group-title="Sayfa 24",join_discord_gg_aivlc2__d0z25e
+#EXTINF:-1 tvg-id="53819" tvg-name="join_discord_gg_aivlc2__d0z25e" tvg-logo="https://catcast.tv/assets/no-logo.svg" group-title="Sayfa 25",join_discord_gg_aivlc2__d0z25e
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36
 #EXTVLCOPT:http-referer=https://catcast.tv/
 https://example.com/?id=join_discord_gg_aivlc2_-d0z25e.m3u8
@@ -2387,15 +2399,15 @@ https://example.com/?id=join_discord_gg_aivlc2_-d3m30u.m3u8
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36
 #EXTVLCOPT:http-referer=https://catcast.tv/
 https://example.com/?id=join_discord_gg_aivlc2_-1auy4k.m3u8
-#EXTINF:-1 tvg-id="53797" tvg-name="join_discord_gg_aivlc2__dx2i7p" tvg-logo="https://catcast.tv/assets/no-logo.svg" group-title="Sayfa 25",join_discord_gg_aivlc2__dx2i7p
+#EXTINF:-1 tvg-id="53797" tvg-name="join_discord_gg_aivlc2__dx2i7p" tvg-logo="https://catcast.tv/assets/no-logo.svg" group-title="Sayfa 26",join_discord_gg_aivlc2__dx2i7p
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36
 #EXTVLCOPT:http-referer=https://catcast.tv/
 https://example.com/?id=join_discord_gg_aivlc2_-dx2i7p.m3u8
-#EXTINF:-1 tvg-id="53796" tvg-name="join_discord_gg_aivlc2__fq0lzb" tvg-logo="https://catcast.tv/assets/no-logo.svg" group-title="Sayfa 25",join_discord_gg_aivlc2__fq0lzb
+#EXTINF:-1 tvg-id="53796" tvg-name="join_discord_gg_aivlc2__fq0lzb" tvg-logo="https://catcast.tv/assets/no-logo.svg" group-title="Sayfa 26",join_discord_gg_aivlc2__fq0lzb
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36
 #EXTVLCOPT:http-referer=https://catcast.tv/
 https://example.com/?id=join_discord_gg_aivlc2_-fq0lzb.m3u8
-#EXTINF:-1 tvg-id="53795" tvg-name="join_discord_gg_aivlc2__c20x1r" tvg-logo="https://catcast.tv/assets/no-logo.svg" group-title="Sayfa 25",join_discord_gg_aivlc2__c20x1r
+#EXTINF:-1 tvg-id="53795" tvg-name="join_discord_gg_aivlc2__c20x1r" tvg-logo="https://catcast.tv/assets/no-logo.svg" group-title="Sayfa 26",join_discord_gg_aivlc2__c20x1r
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36
 #EXTVLCOPT:http-referer=https://catcast.tv/
 https://example.com/?id=join_discord_gg_aivlc2_-c20x1r.m3u8
@@ -2483,15 +2495,15 @@ https://example.com/?id=join_discord_gg_aivlc2_-tsm1mn.m3u8
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36
 #EXTVLCOPT:http-referer=https://catcast.tv/
 https://example.com/?id=join_discord_gg_aivlc2_-z54qzi.m3u8
-#EXTINF:-1 tvg-id="53773" tvg-name="join_discord_gg_aivlc2__dkap78" tvg-logo="https://catcast.tv/assets/no-logo.svg" group-title="Sayfa 26",join_discord_gg_aivlc2__dkap78
+#EXTINF:-1 tvg-id="53773" tvg-name="join_discord_gg_aivlc2__dkap78" tvg-logo="https://catcast.tv/assets/no-logo.svg" group-title="Sayfa 27",join_discord_gg_aivlc2__dkap78
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36
 #EXTVLCOPT:http-referer=https://catcast.tv/
 https://example.com/?id=join_discord_gg_aivlc2_-dkap78.m3u8
-#EXTINF:-1 tvg-id="53772" tvg-name="join_discord_gg_aivlc2__c0jre8" tvg-logo="https://catcast.tv/assets/no-logo.svg" group-title="Sayfa 26",join_discord_gg_aivlc2__c0jre8
+#EXTINF:-1 tvg-id="53772" tvg-name="join_discord_gg_aivlc2__c0jre8" tvg-logo="https://catcast.tv/assets/no-logo.svg" group-title="Sayfa 27",join_discord_gg_aivlc2__c0jre8
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36
 #EXTVLCOPT:http-referer=https://catcast.tv/
 https://example.com/?id=join_discord_gg_aivlc2_-c0jre8.m3u8
-#EXTINF:-1 tvg-id="53771" tvg-name="join_discord_gg_aivlc2__twwr89" tvg-logo="https://catcast.tv/assets/no-logo.svg" group-title="Sayfa 26",join_discord_gg_aivlc2__twwr89
+#EXTINF:-1 tvg-id="53771" tvg-name="join_discord_gg_aivlc2__twwr89" tvg-logo="https://catcast.tv/assets/no-logo.svg" group-title="Sayfa 27",join_discord_gg_aivlc2__twwr89
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36
 #EXTVLCOPT:http-referer=https://catcast.tv/
 https://example.com/?id=join_discord_gg_aivlc2_-twwr89.m3u8
@@ -2579,15 +2591,15 @@ https://example.com/?id=join_discord_gg_aivlc2_-8zraby.m3u8
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36
 #EXTVLCOPT:http-referer=https://catcast.tv/
 https://example.com/?id=join_discord_gg_aivlc2_-la6bwx.m3u8
-#EXTINF:-1 tvg-id="53749" tvg-name="join_discord_gg_aivlc2__rkuhsn" tvg-logo="https://catcast.tv/assets/no-logo.svg" group-title="Sayfa 27",join_discord_gg_aivlc2__rkuhsn
+#EXTINF:-1 tvg-id="53749" tvg-name="join_discord_gg_aivlc2__rkuhsn" tvg-logo="https://catcast.tv/assets/no-logo.svg" group-title="Sayfa 28",join_discord_gg_aivlc2__rkuhsn
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36
 #EXTVLCOPT:http-referer=https://catcast.tv/
 https://example.com/?id=join_discord_gg_aivlc2_-rkuhsn.m3u8
-#EXTINF:-1 tvg-id="53748" tvg-name="join_discord_gg_aivlc2__2bfrsx" tvg-logo="https://catcast.tv/assets/no-logo.svg" group-title="Sayfa 27",join_discord_gg_aivlc2__2bfrsx
+#EXTINF:-1 tvg-id="53748" tvg-name="join_discord_gg_aivlc2__2bfrsx" tvg-logo="https://catcast.tv/assets/no-logo.svg" group-title="Sayfa 28",join_discord_gg_aivlc2__2bfrsx
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36
 #EXTVLCOPT:http-referer=https://catcast.tv/
 https://example.com/?id=join_discord_gg_aivlc2_-2bfrsx.m3u8
-#EXTINF:-1 tvg-id="53747" tvg-name="join_discord_gg_aivlc2__713y3l" tvg-logo="https://catcast.tv/assets/no-logo.svg" group-title="Sayfa 27",join_discord_gg_aivlc2__713y3l
+#EXTINF:-1 tvg-id="53747" tvg-name="join_discord_gg_aivlc2__713y3l" tvg-logo="https://catcast.tv/assets/no-logo.svg" group-title="Sayfa 28",join_discord_gg_aivlc2__713y3l
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36
 #EXTVLCOPT:http-referer=https://catcast.tv/
 https://example.com/?id=join_discord_gg_aivlc2_-713y3l.m3u8
@@ -2675,15 +2687,15 @@ https://example.com/?id=join_discord_gg_aivlc2_-j7kze4.m3u8
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36
 #EXTVLCOPT:http-referer=https://catcast.tv/
 https://example.com/?id=join_discord_gg_aivlc2_-7647jn.m3u8
-#EXTINF:-1 tvg-id="53725" tvg-name="join_discord_gg_aivlc2__bemaut" tvg-logo="https://catcast.tv/assets/no-logo.svg" group-title="Sayfa 28",join_discord_gg_aivlc2__bemaut
+#EXTINF:-1 tvg-id="53725" tvg-name="join_discord_gg_aivlc2__bemaut" tvg-logo="https://catcast.tv/assets/no-logo.svg" group-title="Sayfa 29",join_discord_gg_aivlc2__bemaut
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36
 #EXTVLCOPT:http-referer=https://catcast.tv/
 https://example.com/?id=join_discord_gg_aivlc2_-bemaut.m3u8
-#EXTINF:-1 tvg-id="53724" tvg-name="join_discord_gg_aivlc2__aud5uu" tvg-logo="https://catcast.tv/assets/no-logo.svg" group-title="Sayfa 28",join_discord_gg_aivlc2__aud5uu
+#EXTINF:-1 tvg-id="53724" tvg-name="join_discord_gg_aivlc2__aud5uu" tvg-logo="https://catcast.tv/assets/no-logo.svg" group-title="Sayfa 29",join_discord_gg_aivlc2__aud5uu
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36
 #EXTVLCOPT:http-referer=https://catcast.tv/
 https://example.com/?id=join_discord_gg_aivlc2_-aud5uu.m3u8
-#EXTINF:-1 tvg-id="53723" tvg-name="join_discord_gg_aivlc2__2jjgfh" tvg-logo="https://catcast.tv/assets/no-logo.svg" group-title="Sayfa 28",join_discord_gg_aivlc2__2jjgfh
+#EXTINF:-1 tvg-id="53723" tvg-name="join_discord_gg_aivlc2__2jjgfh" tvg-logo="https://catcast.tv/assets/no-logo.svg" group-title="Sayfa 29",join_discord_gg_aivlc2__2jjgfh
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36
 #EXTVLCOPT:http-referer=https://catcast.tv/
 https://example.com/?id=join_discord_gg_aivlc2_-2jjgfh.m3u8
@@ -2771,15 +2783,15 @@ https://example.com/?id=join_discord_gg_aivlc2_-f1s2vh.m3u8
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36
 #EXTVLCOPT:http-referer=https://catcast.tv/
 https://example.com/?id=join_discord_gg_aivlc2_-654fn0.m3u8
-#EXTINF:-1 tvg-id="53701" tvg-name="join_discord_gg_aivlc2__xldwmx" tvg-logo="https://catcast.tv/assets/no-logo.svg" group-title="Sayfa 29",join_discord_gg_aivlc2__xldwmx
+#EXTINF:-1 tvg-id="53701" tvg-name="join_discord_gg_aivlc2__xldwmx" tvg-logo="https://catcast.tv/assets/no-logo.svg" group-title="Sayfa 30",join_discord_gg_aivlc2__xldwmx
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36
 #EXTVLCOPT:http-referer=https://catcast.tv/
 https://example.com/?id=join_discord_gg_aivlc2_-xldwmx.m3u8
-#EXTINF:-1 tvg-id="53700" tvg-name="join_discord_gg_aivlc2__cg7bbj" tvg-logo="https://catcast.tv/assets/no-logo.svg" group-title="Sayfa 29",join_discord_gg_aivlc2__cg7bbj
+#EXTINF:-1 tvg-id="53700" tvg-name="join_discord_gg_aivlc2__cg7bbj" tvg-logo="https://catcast.tv/assets/no-logo.svg" group-title="Sayfa 30",join_discord_gg_aivlc2__cg7bbj
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36
 #EXTVLCOPT:http-referer=https://catcast.tv/
 https://example.com/?id=join_discord_gg_aivlc2_-cg7bbj.m3u8
-#EXTINF:-1 tvg-id="53699" tvg-name="join_discord_gg_aivlc2__qmg4l1" tvg-logo="https://catcast.tv/assets/no-logo.svg" group-title="Sayfa 29",join_discord_gg_aivlc2__qmg4l1
+#EXTINF:-1 tvg-id="53699" tvg-name="join_discord_gg_aivlc2__qmg4l1" tvg-logo="https://catcast.tv/assets/no-logo.svg" group-title="Sayfa 30",join_discord_gg_aivlc2__qmg4l1
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36
 #EXTVLCOPT:http-referer=https://catcast.tv/
 https://example.com/?id=join_discord_gg_aivlc2_-qmg4l1.m3u8
@@ -2867,15 +2879,15 @@ https://example.com/?id=join_discord_gg_aivlc2_-j8vg7r.m3u8
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36
 #EXTVLCOPT:http-referer=https://catcast.tv/
 https://example.com/?id=join_discord_gg_aivlc2_-jl692k.m3u8
-#EXTINF:-1 tvg-id="53677" tvg-name="join_discord_gg_aivlc2__qia6o0" tvg-logo="https://catcast.tv/assets/no-logo.svg" group-title="Sayfa 30",join_discord_gg_aivlc2__qia6o0
+#EXTINF:-1 tvg-id="53677" tvg-name="join_discord_gg_aivlc2__qia6o0" tvg-logo="https://catcast.tv/assets/no-logo.svg" group-title="Sayfa 31",join_discord_gg_aivlc2__qia6o0
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36
 #EXTVLCOPT:http-referer=https://catcast.tv/
 https://example.com/?id=join_discord_gg_aivlc2_-qia6o0.m3u8
-#EXTINF:-1 tvg-id="53676" tvg-name="join_discord_gg_aivlc2__ndc7u9" tvg-logo="https://catcast.tv/assets/no-logo.svg" group-title="Sayfa 30",join_discord_gg_aivlc2__ndc7u9
+#EXTINF:-1 tvg-id="53676" tvg-name="join_discord_gg_aivlc2__ndc7u9" tvg-logo="https://catcast.tv/assets/no-logo.svg" group-title="Sayfa 31",join_discord_gg_aivlc2__ndc7u9
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36
 #EXTVLCOPT:http-referer=https://catcast.tv/
 https://example.com/?id=join_discord_gg_aivlc2_-ndc7u9.m3u8
-#EXTINF:-1 tvg-id="53675" tvg-name="join_discord_gg_aivlc2__shyyuk" tvg-logo="https://catcast.tv/assets/no-logo.svg" group-title="Sayfa 30",join_discord_gg_aivlc2__shyyuk
+#EXTINF:-1 tvg-id="53675" tvg-name="join_discord_gg_aivlc2__shyyuk" tvg-logo="https://catcast.tv/assets/no-logo.svg" group-title="Sayfa 31",join_discord_gg_aivlc2__shyyuk
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36
 #EXTVLCOPT:http-referer=https://catcast.tv/
 https://example.com/?id=join_discord_gg_aivlc2_-shyyuk.m3u8
@@ -2963,15 +2975,15 @@ https://example.com/?id=join_discord_gg_aivlc2_-kaxxh7.m3u8
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36
 #EXTVLCOPT:http-referer=https://catcast.tv/
 https://example.com/?id=join_discord_gg_aivlc2_-fwpgyk.m3u8
-#EXTINF:-1 tvg-id="53653" tvg-name="join_discord_gg_aivlc2__azrxsz" tvg-logo="https://catcast.tv/assets/no-logo.svg" group-title="Sayfa 31",join_discord_gg_aivlc2__azrxsz
+#EXTINF:-1 tvg-id="53653" tvg-name="join_discord_gg_aivlc2__azrxsz" tvg-logo="https://catcast.tv/assets/no-logo.svg" group-title="Sayfa 32",join_discord_gg_aivlc2__azrxsz
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36
 #EXTVLCOPT:http-referer=https://catcast.tv/
 https://example.com/?id=join_discord_gg_aivlc2_-azrxsz.m3u8
-#EXTINF:-1 tvg-id="53652" tvg-name="join_discord_gg_aivlc2__07sqce" tvg-logo="https://catcast.tv/assets/no-logo.svg" group-title="Sayfa 31",join_discord_gg_aivlc2__07sqce
+#EXTINF:-1 tvg-id="53652" tvg-name="join_discord_gg_aivlc2__07sqce" tvg-logo="https://catcast.tv/assets/no-logo.svg" group-title="Sayfa 32",join_discord_gg_aivlc2__07sqce
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36
 #EXTVLCOPT:http-referer=https://catcast.tv/
 https://example.com/?id=join_discord_gg_aivlc2_-07sqce.m3u8
-#EXTINF:-1 tvg-id="53651" tvg-name="join_discord_gg_aivlc2__wrhk4k" tvg-logo="https://catcast.tv/assets/no-logo.svg" group-title="Sayfa 31",join_discord_gg_aivlc2__wrhk4k
+#EXTINF:-1 tvg-id="53651" tvg-name="join_discord_gg_aivlc2__wrhk4k" tvg-logo="https://catcast.tv/assets/no-logo.svg" group-title="Sayfa 32",join_discord_gg_aivlc2__wrhk4k
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36
 #EXTVLCOPT:http-referer=https://catcast.tv/
 https://example.com/?id=join_discord_gg_aivlc2_-wrhk4k.m3u8
@@ -3059,15 +3071,15 @@ https://example.com/?id=join_discord_gg_aivlc2_-uhqd9m.m3u8
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36
 #EXTVLCOPT:http-referer=https://catcast.tv/
 https://example.com/?id=join_discord_gg_aivlc2_-ch1arp.m3u8
-#EXTINF:-1 tvg-id="53629" tvg-name="join_discord_gg_aivlc2__hkoqk8" tvg-logo="https://catcast.tv/assets/no-logo.svg" group-title="Sayfa 32",join_discord_gg_aivlc2__hkoqk8
+#EXTINF:-1 tvg-id="53629" tvg-name="join_discord_gg_aivlc2__hkoqk8" tvg-logo="https://catcast.tv/assets/no-logo.svg" group-title="Sayfa 33",join_discord_gg_aivlc2__hkoqk8
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36
 #EXTVLCOPT:http-referer=https://catcast.tv/
 https://example.com/?id=join_discord_gg_aivlc2_-hkoqk8.m3u8
-#EXTINF:-1 tvg-id="53628" tvg-name="join_discord_gg_aivlc2__9irnik" tvg-logo="https://catcast.tv/assets/no-logo.svg" group-title="Sayfa 32",join_discord_gg_aivlc2__9irnik
+#EXTINF:-1 tvg-id="53628" tvg-name="join_discord_gg_aivlc2__9irnik" tvg-logo="https://catcast.tv/assets/no-logo.svg" group-title="Sayfa 33",join_discord_gg_aivlc2__9irnik
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36
 #EXTVLCOPT:http-referer=https://catcast.tv/
 https://example.com/?id=join_discord_gg_aivlc2_-9irnik.m3u8
-#EXTINF:-1 tvg-id="53627" tvg-name="join_discord_gg_aivlc2__w6b837" tvg-logo="https://catcast.tv/assets/no-logo.svg" group-title="Sayfa 32",join_discord_gg_aivlc2__w6b837
+#EXTINF:-1 tvg-id="53627" tvg-name="join_discord_gg_aivlc2__w6b837" tvg-logo="https://catcast.tv/assets/no-logo.svg" group-title="Sayfa 33",join_discord_gg_aivlc2__w6b837
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36
 #EXTVLCOPT:http-referer=https://catcast.tv/
 https://example.com/?id=join_discord_gg_aivlc2_-w6b837.m3u8
@@ -3155,15 +3167,15 @@ https://example.com/?id=join_discord_gg_aivlc2_-9equhb.m3u8
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36
 #EXTVLCOPT:http-referer=https://catcast.tv/
 https://example.com/?id=join_discord_gg_aivlc2_-rumya8.m3u8
-#EXTINF:-1 tvg-id="53605" tvg-name="join_discord_gg_aivlc2__281ceb" tvg-logo="https://catcast.tv/assets/no-logo.svg" group-title="Sayfa 33",join_discord_gg_aivlc2__281ceb
+#EXTINF:-1 tvg-id="53605" tvg-name="join_discord_gg_aivlc2__281ceb" tvg-logo="https://catcast.tv/assets/no-logo.svg" group-title="Sayfa 34",join_discord_gg_aivlc2__281ceb
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36
 #EXTVLCOPT:http-referer=https://catcast.tv/
 https://example.com/?id=join_discord_gg_aivlc2_-281ceb.m3u8
-#EXTINF:-1 tvg-id="53604" tvg-name="join_discord_gg_aivlc2__0r7f0s" tvg-logo="https://catcast.tv/assets/no-logo.svg" group-title="Sayfa 33",join_discord_gg_aivlc2__0r7f0s
+#EXTINF:-1 tvg-id="53604" tvg-name="join_discord_gg_aivlc2__0r7f0s" tvg-logo="https://catcast.tv/assets/no-logo.svg" group-title="Sayfa 34",join_discord_gg_aivlc2__0r7f0s
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36
 #EXTVLCOPT:http-referer=https://catcast.tv/
 https://example.com/?id=join_discord_gg_aivlc2_-0r7f0s.m3u8
-#EXTINF:-1 tvg-id="53603" tvg-name="join_discord_gg_aivlc2__zrz84p" tvg-logo="https://catcast.tv/assets/no-logo.svg" group-title="Sayfa 33",join_discord_gg_aivlc2__zrz84p
+#EXTINF:-1 tvg-id="53603" tvg-name="join_discord_gg_aivlc2__zrz84p" tvg-logo="https://catcast.tv/assets/no-logo.svg" group-title="Sayfa 34",join_discord_gg_aivlc2__zrz84p
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36
 #EXTVLCOPT:http-referer=https://catcast.tv/
 https://example.com/?id=join_discord_gg_aivlc2_-zrz84p.m3u8
@@ -3251,15 +3263,15 @@ https://example.com/?id=join_discord_gg_aivlc2_-ebtfmm.m3u8
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36
 #EXTVLCOPT:http-referer=https://catcast.tv/
 https://example.com/?id=join_discord_gg_aivlc2_-rfxkbn.m3u8
-#EXTINF:-1 tvg-id="53581" tvg-name="join_discord_gg_aivlc2__v2yyjy" tvg-logo="https://catcast.tv/assets/no-logo.svg" group-title="Sayfa 34",join_discord_gg_aivlc2__v2yyjy
+#EXTINF:-1 tvg-id="53581" tvg-name="join_discord_gg_aivlc2__v2yyjy" tvg-logo="https://catcast.tv/assets/no-logo.svg" group-title="Sayfa 35",join_discord_gg_aivlc2__v2yyjy
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36
 #EXTVLCOPT:http-referer=https://catcast.tv/
 https://example.com/?id=join_discord_gg_aivlc2_-v2yyjy.m3u8
-#EXTINF:-1 tvg-id="53580" tvg-name="join_discord_gg_aivlc2__ohvwjm" tvg-logo="https://catcast.tv/assets/no-logo.svg" group-title="Sayfa 34",join_discord_gg_aivlc2__ohvwjm
+#EXTINF:-1 tvg-id="53580" tvg-name="join_discord_gg_aivlc2__ohvwjm" tvg-logo="https://catcast.tv/assets/no-logo.svg" group-title="Sayfa 35",join_discord_gg_aivlc2__ohvwjm
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36
 #EXTVLCOPT:http-referer=https://catcast.tv/
 https://example.com/?id=join_discord_gg_aivlc2_-ohvwjm.m3u8
-#EXTINF:-1 tvg-id="53579" tvg-name="join_discord_gg_aivlc2__ytg727" tvg-logo="https://catcast.tv/assets/no-logo.svg" group-title="Sayfa 34",join_discord_gg_aivlc2__ytg727
+#EXTINF:-1 tvg-id="53579" tvg-name="join_discord_gg_aivlc2__ytg727" tvg-logo="https://catcast.tv/assets/no-logo.svg" group-title="Sayfa 35",join_discord_gg_aivlc2__ytg727
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36
 #EXTVLCOPT:http-referer=https://catcast.tv/
 https://example.com/?id=join_discord_gg_aivlc2_-ytg727.m3u8
@@ -3347,15 +3359,15 @@ https://example.com/?id=chan-ea9ltr.m3u8
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36
 #EXTVLCOPT:http-referer=https://catcast.tv/
 https://example.com/?id=chan-xk8gs3.m3u8
-#EXTINF:-1 tvg-id="53552" tvg-name="chan_lr4ims" tvg-logo="https://catcast.tv/assets/no-logo.svg" group-title="Sayfa 35",chan_lr4ims
+#EXTINF:-1 tvg-id="53552" tvg-name="chan_lr4ims" tvg-logo="https://catcast.tv/assets/no-logo.svg" group-title="Sayfa 36",chan_lr4ims
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36
 #EXTVLCOPT:http-referer=https://catcast.tv/
 https://example.com/?id=chan-lr4ims.m3u8
-#EXTINF:-1 tvg-id="52551" tvg-name="Канал Дед мороза" tvg-logo="https://img.catcast.tv/uploads/14102026/logos/52551-6acf8e7b006c4.jpg" group-title="Sayfa 35",Канал Дед мороза
+#EXTINF:-1 tvg-id="52551" tvg-name="Канал Дед мороза" tvg-logo="https://img.catcast.tv/uploads/14102026/logos/52551-6acf8e7b006c4.jpg" group-title="Sayfa 36",Канал Дед мороза
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36
 #EXTVLCOPT:http-referer=https://catcast.tv/
 https://example.com/?id=VawkTV.m3u8
-#EXTINF:-1 tvg-id="52550" tvg-name="PhantomTestChan" tvg-logo="https://catcast.tv/assets/no-logo.svg" group-title="Sayfa 35",PhantomTestChan
+#EXTINF:-1 tvg-id="52550" tvg-name="PhantomTestChan" tvg-logo="https://catcast.tv/assets/no-logo.svg" group-title="Sayfa 36",PhantomTestChan
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36
 #EXTVLCOPT:http-referer=https://catcast.tv/
 https://example.com/?id=phantomtestchan9876.m3u8
@@ -3443,15 +3455,15 @@ https://example.com/?id=nostalgjia.m3u8
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36
 #EXTVLCOPT:http-referer=https://catcast.tv/
 https://example.com/?id=timofey-tv.m3u8
-#EXTINF:-1 tvg-id="52067" tvg-name="огурец" tvg-logo="https://catcast.tv/assets/no-logo.svg" group-title="Sayfa 36",огурец
+#EXTINF:-1 tvg-id="52067" tvg-name="огурец" tvg-logo="https://catcast.tv/assets/no-logo.svg" group-title="Sayfa 37",огурец
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36
 #EXTVLCOPT:http-referer=https://catcast.tv/
 https://example.com/?id=огурец.m3u8
-#EXTINF:-1 tvg-id="52063" tvg-name="Макс ТВ 3" tvg-logo="https://catcast.tv/assets/no-logo.svg" group-title="Sayfa 36",Макс ТВ 3
+#EXTINF:-1 tvg-id="52063" tvg-name="Макс ТВ 3" tvg-logo="https://catcast.tv/assets/no-logo.svg" group-title="Sayfa 37",Макс ТВ 3
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36
 #EXTVLCOPT:http-referer=https://catcast.tv/
 https://example.com/?id=макс-тв3.m3u8
-#EXTINF:-1 tvg-id="52062" tvg-name="ТИМОШКА ТВ" tvg-logo="https://catcast.tv/assets/no-logo.svg" group-title="Sayfa 36",ТИМОШКА ТВ
+#EXTINF:-1 tvg-id="52062" tvg-name="ТИМОШКА ТВ" tvg-logo="https://catcast.tv/assets/no-logo.svg" group-title="Sayfa 37",ТИМОШКА ТВ
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36
 #EXTVLCOPT:http-referer=https://catcast.tv/
 https://example.com/?id=тимошка-тв.m3u8
@@ -3459,10 +3471,10 @@ https://example.com/?id=тимошка-тв.m3u8
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36
 #EXTVLCOPT:http-referer=https://catcast.tv/
 https://example.com/?id=нейро-тв2канал.m3u8
-#EXTINF:-1 tvg-id="52056" tvg-name="VA" tvg-logo="https://catcast.tv/assets/no-logo.svg" group-title="Sayfa 37",VA
+#EXTINF:-1 tvg-id="52056" tvg-name="VA TV" tvg-logo="https://img.catcast.tv/uploads/10122026/logos/52056-6b1a30147790c.png" group-title="Sayfa 37",VA TV
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36
 #EXTVLCOPT:http-referer=https://catcast.tv/
-https://example.com/?id=tvlive.m3u8
+https://example.com/?id=va-tv.m3u8
 #EXTINF:-1 tvg-id="52055" tvg-name="поеботина тв" tvg-logo="https://img.catcast.tv/uploads/16102026/logos/52055-6ad2580091022.png" group-title="Sayfa 37",поеботина тв
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36
 #EXTVLCOPT:http-referer=https://catcast.tv/
@@ -3539,15 +3551,15 @@ https://example.com/?id=коте-тв76.m3u8
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36
 #EXTVLCOPT:http-referer=https://catcast.tv/
 https://example.com/?id=4tv-catcast.m3u8
-#EXTINF:-1 tvg-id="52032" tvg-name="КАРЕН 1" tvg-logo="https://catcast.tv/assets/no-logo.svg" group-title="Sayfa 37",КАРЕН 1
+#EXTINF:-1 tvg-id="52032" tvg-name="КАРЕН 1" tvg-logo="https://catcast.tv/assets/no-logo.svg" group-title="Sayfa 38",КАРЕН 1
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36
 #EXTVLCOPT:http-referer=https://catcast.tv/
 https://example.com/?id=карен-1.m3u8
-#EXTINF:-1 tvg-id="52030" tvg-name="SIVKOVCHIK CHANNEL Global" tvg-logo="https://img.catcast.tv/uploads/09102026/logos/52030-6ac88a1123306.png" group-title="Sayfa 37",SIVKOVCHIK CHANNEL Global
+#EXTINF:-1 tvg-id="52030" tvg-name="SIVKOVCHIK CHANNEL Global" tvg-logo="https://img.catcast.tv/uploads/09102026/logos/52030-6ac88a1123306.png" group-title="Sayfa 38",SIVKOVCHIK CHANNEL Global
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36
 #EXTVLCOPT:http-referer=https://catcast.tv/
 https://example.com/?id=sivkovchik-channel.m3u8
-#EXTINF:-1 tvg-id="52029" tvg-name="КиноИгры ТВ" tvg-logo="https://catcast.tv/assets/no-logo.svg" group-title="Sayfa 37",КиноИгры ТВ
+#EXTINF:-1 tvg-id="52029" tvg-name="КиноИгры ТВ" tvg-logo="https://catcast.tv/assets/no-logo.svg" group-title="Sayfa 38",КиноИгры ТВ
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36
 #EXTVLCOPT:http-referer=https://catcast.tv/
 https://example.com/?id=киноигры-тв.m3u8
@@ -3635,15 +3647,15 @@ https://example.com/?id=ВЫФ-ВЫФВЫФВЫВФЫФВЫВФЫЫВФ.m3u8
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36
 #EXTVLCOPT:http-referer=https://catcast.tv/
 https://example.com/?id=disney-juniorfaland.m3u8
-#EXTINF:-1 tvg-id="52006" tvg-name="Тимощя TV 4" tvg-logo="https://img.catcast.tv/uploads/05102026/logos/52006-6ac3d951dbe17.png" group-title="Sayfa 38",Тимощя TV 4
+#EXTINF:-1 tvg-id="52006" tvg-name="Тимощя TV 4" tvg-logo="https://img.catcast.tv/uploads/05102026/logos/52006-6ac3d951dbe17.png" group-title="Sayfa 39",Тимощя TV 4
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36
 #EXTVLCOPT:http-referer=https://catcast.tv/
 https://example.com/?id=timoshatvofficial.m3u8
-#EXTINF:-1 tvg-id="52005" tvg-name="Тимощя TV 3" tvg-logo="https://img.catcast.tv/uploads/05102026/logos/52005-6ac3d82c60d7b.png" group-title="Sayfa 38",Тимощя TV 3
+#EXTINF:-1 tvg-id="52005" tvg-name="Тимощя TV 3" tvg-logo="https://img.catcast.tv/uploads/05102026/logos/52005-6ac3d82c60d7b.png" group-title="Sayfa 39",Тимощя TV 3
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36
 #EXTVLCOPT:http-referer=https://catcast.tv/
 https://example.com/?id=timosha-tv-official.m3u8
-#EXTINF:-1 tvg-id="52004" tvg-name="Black 24" tvg-logo="https://catcast.tv/assets/no-logo.svg" group-title="Sayfa 38",Black 24
+#EXTINF:-1 tvg-id="52004" tvg-name="Black 24" tvg-logo="https://catcast.tv/assets/no-logo.svg" group-title="Sayfa 39",Black 24
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36
 #EXTVLCOPT:http-referer=https://catcast.tv/
 https://example.com/?id=black-24.m3u8
@@ -3731,15 +3743,15 @@ https://example.com/?id=govnosel-tv.m3u8
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36
 #EXTVLCOPT:http-referer=https://catcast.tv/
 https://example.com/?id=okutv.m3u8
-#EXTINF:-1 tvg-id="51976" tvg-name="GagaTB" tvg-logo="https://catcast.tv/assets/no-logo.svg" group-title="Sayfa 39",GagaTB
+#EXTINF:-1 tvg-id="51976" tvg-name="GagaTB" tvg-logo="https://catcast.tv/assets/no-logo.svg" group-title="Sayfa 40",GagaTB
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36
 #EXTVLCOPT:http-referer=https://catcast.tv/
 https://example.com/?id=gagatb.m3u8
-#EXTINF:-1 tvg-id="51975" tvg-name="RJM" tvg-logo="https://img.catcast.tv/uploads/21102026/logos/51975-6ad8823c674de.png" group-title="Sayfa 39",RJM
+#EXTINF:-1 tvg-id="51975" tvg-name="RJM" tvg-logo="https://img.catcast.tv/uploads/21102026/logos/51975-6ad8823c674de.png" group-title="Sayfa 40",RJM
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36
 #EXTVLCOPT:http-referer=https://catcast.tv/
 https://example.com/?id=rjm-tv.m3u8
-#EXTINF:-1 tvg-id="51974" tvg-name="OkakTB" tvg-logo="https://catcast.tv/assets/no-logo.svg" group-title="Sayfa 39",OkakTB
+#EXTINF:-1 tvg-id="51974" tvg-name="OkakTB" tvg-logo="https://catcast.tv/assets/no-logo.svg" group-title="Sayfa 40",OkakTB
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36
 #EXTVLCOPT:http-referer=https://catcast.tv/
 https://example.com/?id=okaktb.m3u8
@@ -3827,15 +3839,15 @@ https://example.com/?id=kibivideo.m3u8
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36
 #EXTVLCOPT:http-referer=https://catcast.tv/
 https://example.com/?id=horizont-tv.m3u8
-#EXTINF:-1 tvg-id="51942" tvg-name="Смарт ТВ" tvg-logo="https://catcast.tv/assets/no-logo.svg" group-title="Sayfa 40",Смарт ТВ
+#EXTINF:-1 tvg-id="51942" tvg-name="Смарт ТВ" tvg-logo="https://catcast.tv/assets/no-logo.svg" group-title="Sayfa 41",Смарт ТВ
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36
 #EXTVLCOPT:http-referer=https://catcast.tv/
 https://example.com/?id=смарт-тв.m3u8
-#EXTINF:-1 tvg-id="51941" tvg-name="SBA Bear TV" tvg-logo="https://img.catcast.tv/uploads/17102026/logos/51941-6ad3606b0aa69.jpg" group-title="Sayfa 40",SBA Bear TV
+#EXTINF:-1 tvg-id="51941" tvg-name="SBA Bear TV" tvg-logo="https://img.catcast.tv/uploads/17102026/logos/51941-6ad3606b0aa69.jpg" group-title="Sayfa 41",SBA Bear TV
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36
 #EXTVLCOPT:http-referer=https://catcast.tv/
 https://example.com/?id=sba-beartv.m3u8
-#EXTINF:-1 tvg-id="51940" tvg-name="Лучезар" tvg-logo="https://img.catcast.tv/uploads/30092026/logos/51940-6abcfb8cdadce.jpg" group-title="Sayfa 40",Лучезар
+#EXTINF:-1 tvg-id="51940" tvg-name="Лучезар" tvg-logo="https://img.catcast.tv/uploads/30092026/logos/51940-6abcfb8cdadce.jpg" group-title="Sayfa 41",Лучезар
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36
 #EXTVLCOPT:http-referer=https://catcast.tv/
 https://example.com/?id=Luchezarrtv.m3u8
@@ -3923,15 +3935,15 @@ https://example.com/?id=karentv.m3u8
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36
 #EXTVLCOPT:http-referer=https://catcast.tv/
 https://example.com/?id=приколюхи-тв.m3u8
-#EXTINF:-1 tvg-id="51915" tvg-name="Новгород-ТВ (CATCAST)" tvg-logo="https://img.catcast.tv/uploads/27092026/logos/51915-6ab8914e7ac94.png" group-title="Sayfa 41",Новгород-ТВ (CATCAST)
+#EXTINF:-1 tvg-id="51915" tvg-name="Новгород-ТВ (CATCAST)" tvg-logo="https://img.catcast.tv/uploads/27092026/logos/51915-6ab8914e7ac94.png" group-title="Sayfa 42",Новгород-ТВ (CATCAST)
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36
 #EXTVLCOPT:http-referer=https://catcast.tv/
 https://example.com/?id=новгород-тв.m3u8
-#EXTINF:-1 tvg-id="51914" tvg-name="Frutiger TV" tvg-logo="https://img.catcast.tv/uploads/27092026/logos/51914-6ab8468dd77bb.jpg" group-title="Sayfa 41",Frutiger TV
+#EXTINF:-1 tvg-id="51914" tvg-name="Frutiger TV" tvg-logo="https://img.catcast.tv/uploads/27092026/logos/51914-6ab8468dd77bb.jpg" group-title="Sayfa 42",Frutiger TV
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36
 #EXTVLCOPT:http-referer=https://catcast.tv/
 https://example.com/?id=frutiger-tv.m3u8
-#EXTINF:-1 tvg-id="51913" tvg-name="кактус" tvg-logo="https://img.catcast.tv/uploads/27092026/logos/51913-6ab83919db2f2.png" group-title="Sayfa 41",кактус
+#EXTINF:-1 tvg-id="51913" tvg-name="кактус" tvg-logo="https://img.catcast.tv/uploads/27092026/logos/51913-6ab83919db2f2.png" group-title="Sayfa 42",кактус
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36
 #EXTVLCOPT:http-referer=https://catcast.tv/
 https://example.com/?id=кактус.m3u8
@@ -4019,15 +4031,15 @@ https://example.com/?id=марио-1.m3u8
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36
 #EXTVLCOPT:http-referer=https://catcast.tv/
 https://example.com/?id=сракосранск-24.m3u8
-#EXTINF:-1 tvg-id="51890" tvg-name="Limi Plus" tvg-logo="https://catcast.tv/assets/no-logo.svg" group-title="Sayfa 42",Limi Plus
+#EXTINF:-1 tvg-id="51890" tvg-name="Limi Plus" tvg-logo="https://catcast.tv/assets/no-logo.svg" group-title="Sayfa 43",Limi Plus
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36
 #EXTVLCOPT:http-referer=https://catcast.tv/
 https://example.com/?id=limi-plustv.m3u8
-#EXTINF:-1 tvg-id="51889" tvg-name="Bad tv" tvg-logo="https://catcast.tv/assets/no-logo.svg" group-title="Sayfa 42",Bad tv
+#EXTINF:-1 tvg-id="51889" tvg-name="Bad tv" tvg-logo="https://catcast.tv/assets/no-logo.svg" group-title="Sayfa 43",Bad tv
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36
 #EXTVLCOPT:http-referer=https://catcast.tv/
 https://example.com/?id=bad-tv.m3u8
-#EXTINF:-1 tvg-id="51888" tvg-name="Куй тб легаси спадщина" tvg-logo="https://catcast.tv/assets/no-logo.svg" group-title="Sayfa 42",Куй тб легаси спадщина
+#EXTINF:-1 tvg-id="51888" tvg-name="Куй тб легаси спадщина" tvg-logo="https://catcast.tv/assets/no-logo.svg" group-title="Sayfa 43",Куй тб легаси спадщина
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36
 #EXTVLCOPT:http-referer=https://catcast.tv/
 https://example.com/?id=куй-тблегасиспадщина.m3u8
@@ -4115,15 +4127,15 @@ https://example.com/?id=kusamtv.m3u8
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36
 #EXTVLCOPT:http-referer=https://catcast.tv/
 https://example.com/?id=котонетрф.m3u8
-#EXTINF:-1 tvg-id="51865" tvg-name="AnimaxRomaniaOnlineTV" tvg-logo="https://catcast.tv/assets/no-logo.svg" group-title="Sayfa 43",AnimaxRomaniaOnlineTV
+#EXTINF:-1 tvg-id="51865" tvg-name="AnimaxRomaniaOnlineTV" tvg-logo="https://catcast.tv/assets/no-logo.svg" group-title="Sayfa 44",AnimaxRomaniaOnlineTV
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36
 #EXTVLCOPT:http-referer=https://catcast.tv/
 https://example.com/?id=animaxromaniaonlinetv.m3u8
-#EXTINF:-1 tvg-id="51864" tvg-name="Pavlodar TV" tvg-logo="https://catcast.tv/assets/no-logo.svg" group-title="Sayfa 43",Pavlodar TV
+#EXTINF:-1 tvg-id="51864" tvg-name="Pavlodar TV" tvg-logo="https://catcast.tv/assets/no-logo.svg" group-title="Sayfa 44",Pavlodar TV
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36
 #EXTVLCOPT:http-referer=https://catcast.tv/
 https://example.com/?id=zhanibekplaytv.m3u8
-#EXTINF:-1 tvg-id="51863" tvg-name="Вилли тв" tvg-logo="https://catcast.tv/assets/no-logo.svg" group-title="Sayfa 43",Вилли тв
+#EXTINF:-1 tvg-id="51863" tvg-name="Вилли тв" tvg-logo="https://catcast.tv/assets/no-logo.svg" group-title="Sayfa 44",Вилли тв
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36
 #EXTVLCOPT:http-referer=https://catcast.tv/
 https://example.com/?id=вилли-тв.m3u8
@@ -4211,15 +4223,15 @@ https://example.com/?id=neiroomnomtv.m3u8
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36
 #EXTVLCOPT:http-referer=https://catcast.tv/
 https://example.com/?id=кибер-бараштв.m3u8
-#EXTINF:-1 tvg-id="51841" tvg-name="Сплат ТВ" tvg-logo="https://img.catcast.tv/uploads/20092026/logos/51841-6aafeee5715ee.png" group-title="Sayfa 44",Сплат ТВ
+#EXTINF:-1 tvg-id="51841" tvg-name="Сплат ТВ" tvg-logo="https://img.catcast.tv/uploads/20092026/logos/51841-6aafeee5715ee.png" group-title="Sayfa 45",Сплат ТВ
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36
 #EXTVLCOPT:http-referer=https://catcast.tv/
 https://example.com/?id=SplatTV.m3u8
-#EXTINF:-1 tvg-id="51840" tvg-name="НейроРадио" tvg-logo="https://img.catcast.tv/uploads/20092026/logos/51840-6aafc4d38e359.png" group-title="Sayfa 44",НейроРадио
+#EXTINF:-1 tvg-id="51840" tvg-name="НейроРадио" tvg-logo="https://img.catcast.tv/uploads/20092026/logos/51840-6aafc4d38e359.png" group-title="Sayfa 45",НейроРадио
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36
 #EXTVLCOPT:http-referer=https://catcast.tv/
 https://example.com/?id=нейрорадио.m3u8
-#EXTINF:-1 tvg-id="51839" tvg-name="КАРЕН KIDS" tvg-logo="https://img.catcast.tv/uploads/20092026/logos/51839-6aafba91e256e.jpg" group-title="Sayfa 44",КАРЕН KIDS
+#EXTINF:-1 tvg-id="51839" tvg-name="КАРЕН KIDS" tvg-logo="https://img.catcast.tv/uploads/20092026/logos/51839-6aafba91e256e.jpg" group-title="Sayfa 45",КАРЕН KIDS
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36
 #EXTVLCOPT:http-referer=https://catcast.tv/
 https://example.com/?id=karen-kids.m3u8
@@ -4307,15 +4319,15 @@ https://example.com/?id=neyarustv.m3u8
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36
 #EXTVLCOPT:http-referer=https://catcast.tv/
 https://example.com/?id=neurotvoriginal.m3u8
-#EXTINF:-1 tvg-id="51813" tvg-name="Хрустяшка ТВ" tvg-logo="https://catcast.tv/assets/no-logo.svg" group-title="Sayfa 45",Хрустяшка ТВ
+#EXTINF:-1 tvg-id="51813" tvg-name="Хрустяшка ТВ" tvg-logo="https://catcast.tv/assets/no-logo.svg" group-title="Sayfa 46",Хрустяшка ТВ
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36
 #EXTVLCOPT:http-referer=https://catcast.tv/
 https://example.com/?id=хрустяшкаtv.m3u8
-#EXTINF:-1 tvg-id="51812" tvg-name="Хрустяшка ТВ" tvg-logo="https://catcast.tv/assets/no-logo.svg" group-title="Sayfa 45",Хрустяшка ТВ
+#EXTINF:-1 tvg-id="51812" tvg-name="Хрустяшка ТВ" tvg-logo="https://catcast.tv/assets/no-logo.svg" group-title="Sayfa 46",Хрустяшка ТВ
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36
 #EXTVLCOPT:http-referer=https://catcast.tv/
 https://example.com/?id=хрустяшка-тв.m3u8
-#EXTINF:-1 tvg-id="51811" tvg-name="Нейро Карусель" tvg-logo="https://catcast.tv/assets/no-logo.svg" group-title="Sayfa 45",Нейро Карусель
+#EXTINF:-1 tvg-id="51811" tvg-name="Нейро Карусель" tvg-logo="https://catcast.tv/assets/no-logo.svg" group-title="Sayfa 46",Нейро Карусель
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36
 #EXTVLCOPT:http-referer=https://catcast.tv/
 https://example.com/?id=Neurokarusel.m3u8
@@ -4403,15 +4415,15 @@ https://example.com/?id=смайллекс-тв1hdtest.m3u8
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36
 #EXTVLCOPT:http-referer=https://catcast.tv/
 https://example.com/?id=смайллекс-тв1test.m3u8
-#EXTINF:-1 tvg-id="51780" tvg-name="SWTVOFFICAL" tvg-logo="https://catcast.tv/assets/no-logo.svg" group-title="Sayfa 46",SWTVOFFICAL
+#EXTINF:-1 tvg-id="51780" tvg-name="SWTVOFFICAL" tvg-logo="https://catcast.tv/assets/no-logo.svg" group-title="Sayfa 47",SWTVOFFICAL
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36
 #EXTVLCOPT:http-referer=https://catcast.tv/
 https://example.com/?id=swtvoffical.m3u8
-#EXTINF:-1 tvg-id="51779" tvg-name="12.30" tvg-logo="https://img.catcast.tv/uploads/17092026/logos/51779-6aac230421f7b.png" group-title="Sayfa 46",12.30
+#EXTINF:-1 tvg-id="51779" tvg-name="12.30" tvg-logo="https://img.catcast.tv/uploads/17092026/logos/51779-6aac230421f7b.png" group-title="Sayfa 47",12.30
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36
 #EXTVLCOPT:http-referer=https://catcast.tv/
 https://example.com/?id=12-30.m3u8
-#EXTINF:-1 tvg-id="51778" tvg-name="SIRIUS_KLASSIKA_TV" tvg-logo="https://img.catcast.tv/uploads/19092026/logos/51778-6aadc67be499e.jpg" group-title="Sayfa 46",SIRIUS_KLASSIKA_TV
+#EXTINF:-1 tvg-id="51778" tvg-name="SIRIUS_KLASSIKA_TV" tvg-logo="https://img.catcast.tv/uploads/19092026/logos/51778-6aadc67be499e.jpg" group-title="Sayfa 47",SIRIUS_KLASSIKA_TV
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36
 #EXTVLCOPT:http-referer=https://catcast.tv/
 https://example.com/?id=sirius_klassika_tv.m3u8
@@ -4499,15 +4511,15 @@ https://example.com/?id=paper.m3u8
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36
 #EXTVLCOPT:http-referer=https://catcast.tv/
 https://example.com/?id=dodocet.m3u8
-#EXTINF:-1 tvg-id="51752" tvg-name="Jamer" tvg-logo="https://img.catcast.tv/uploads/14092026/logos/51752-6aa7b9f1920af.png" group-title="Sayfa 47",Jamer
+#EXTINF:-1 tvg-id="51752" tvg-name="Jamer" tvg-logo="https://img.catcast.tv/uploads/14092026/logos/51752-6aa7b9f1920af.png" group-title="Sayfa 48",Jamer
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36
 #EXTVLCOPT:http-referer=https://catcast.tv/
 https://example.com/?id=jameritv.m3u8
-#EXTINF:-1 tvg-id="51751" tvg-name="tugba-yurt" tvg-logo="https://catcast.tv/assets/no-logo.svg" group-title="Sayfa 47",tugba-yurt
+#EXTINF:-1 tvg-id="51751" tvg-name="tugba-yurt" tvg-logo="https://catcast.tv/assets/no-logo.svg" group-title="Sayfa 48",tugba-yurt
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36
 #EXTVLCOPT:http-referer=https://catcast.tv/
 https://example.com/?id=tugba-yurt.m3u8
-#EXTINF:-1 tvg-id="51750" tvg-name="fjfjfjfjjhjhhj" tvg-logo="https://catcast.tv/assets/no-logo.svg" group-title="Sayfa 47",fjfjfjfjjhjhhj
+#EXTINF:-1 tvg-id="51750" tvg-name="fjfjfjfjjhjhhj" tvg-logo="https://catcast.tv/assets/no-logo.svg" group-title="Sayfa 48",fjfjfjfjjhjhhj
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36
 #EXTVLCOPT:http-referer=https://catcast.tv/
 https://example.com/?id=fjfjfjfjjhjhhj.m3u8
@@ -4595,15 +4607,15 @@ https://example.com/?id=turkmuzik.m3u8
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36
 #EXTVLCOPT:http-referer=https://catcast.tv/
 https://example.com/?id=смайллекс-тв1.m3u8
-#EXTINF:-1 tvg-id="51728" tvg-name="капусак карусель предатель" tvg-logo="https://catcast.tv/assets/no-logo.svg" group-title="Sayfa 48",капусак карусель предатель
+#EXTINF:-1 tvg-id="51728" tvg-name="капусак карусель предатель" tvg-logo="https://catcast.tv/assets/no-logo.svg" group-title="Sayfa 49",капусак карусель предатель
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36
 #EXTVLCOPT:http-referer=https://catcast.tv/
 https://example.com/?id=капусак-карусельпредатель.m3u8
-#EXTINF:-1 tvg-id="51727" tvg-name="Котость ТВ ООО "КОТТВ"" tvg-logo="https://catcast.tv/assets/no-logo.svg" group-title="Sayfa 48",Котость ТВ ООО "КОТТВ"
+#EXTINF:-1 tvg-id="51727" tvg-name="Котость ТВ ООО "КОТТВ"" tvg-logo="https://catcast.tv/assets/no-logo.svg" group-title="Sayfa 49",Котость ТВ ООО "КОТТВ"
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36
 #EXTVLCOPT:http-referer=https://catcast.tv/
 https://example.com/?id=котость-твооокоттв.m3u8
-#EXTINF:-1 tvg-id="51726" tvg-name="CrystalizeChannel" tvg-logo="https://img.catcast.tv/uploads/14092026/logos/51726-6aa7b735c1e33.png" group-title="Sayfa 48",CrystalizeChannel
+#EXTINF:-1 tvg-id="51726" tvg-name="CrystalizeChannel" tvg-logo="https://img.catcast.tv/uploads/14092026/logos/51726-6aa7b735c1e33.png" group-title="Sayfa 49",CrystalizeChannel
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36
 #EXTVLCOPT:http-referer=https://catcast.tv/
 https://example.com/?id=nu_tipa_cristal_XD.m3u8
@@ -4691,15 +4703,15 @@ https://example.com/?id=LamagentTvtoon.m3u8
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36
 #EXTVLCOPT:http-referer=https://catcast.tv/
 https://example.com/?id=ру-твне.m3u8
-#EXTINF:-1 tvg-id="51698" tvg-name="Алисия" tvg-logo="https://catcast.tv/assets/no-logo.svg" group-title="Sayfa 49",Алисия
+#EXTINF:-1 tvg-id="51698" tvg-name="Алисия" tvg-logo="https://catcast.tv/assets/no-logo.svg" group-title="Sayfa 50",Алисия
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36
 #EXTVLCOPT:http-referer=https://catcast.tv/
 https://example.com/?id=алисия.m3u8
-#EXTINF:-1 tvg-id="51695" tvg-name="RAZ3" tvg-logo="https://img.catcast.tv/uploads/02092026/logos/51695-6a9824493689f.png" group-title="Sayfa 49",RAZ3
+#EXTINF:-1 tvg-id="51695" tvg-name="RAZ3" tvg-logo="https://img.catcast.tv/uploads/02092026/logos/51695-6a9824493689f.png" group-title="Sayfa 50",RAZ3
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36
 #EXTVLCOPT:http-referer=https://catcast.tv/
 https://example.com/?id=RAZ.m3u8
-#EXTINF:-1 tvg-id="51694" tvg-name="RTV-Russia" tvg-logo="https://catcast.tv/assets/no-logo.svg" group-title="Sayfa 49",RTV-Russia
+#EXTINF:-1 tvg-id="51694" tvg-name="RTV-Russia" tvg-logo="https://catcast.tv/assets/no-logo.svg" group-title="Sayfa 50",RTV-Russia
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36
 #EXTVLCOPT:http-referer=https://catcast.tv/
 https://example.com/?id=rtv-russia.m3u8
@@ -4787,18 +4799,22 @@ https://example.com/?id=с24.m3u8
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36
 #EXTVLCOPT:http-referer=https://catcast.tv/
 https://example.com/?id=агапофкафм.m3u8
-#EXTINF:-1 tvg-id="51665" tvg-name="Formula 1 studio" tvg-logo="https://catcast.tv/assets/no-logo.svg" group-title="Sayfa 50",Formula 1 studio
+#EXTINF:-1 tvg-id="35342" tvg-name="Кон Плюс" tvg-logo="https://catcast.tv/assets/no-logo.svg" group-title="Sayfa 480",Кон Плюс
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36
 #EXTVLCOPT:http-referer=https://catcast.tv/
-https://example.com/?id=formula-1studio.m3u8
-#EXTINF:-1 tvg-id="51664" tvg-name="НТТ" tvg-logo="https://img.catcast.tv/uploads/30082026/logos/51664-6a93e2a23fb14.jpg" group-title="Sayfa 50",НТТ
+https://example.com/?id=kon_plyus.m3u8
+#EXTINF:-1 tvg-id="35341" tvg-name="MusicTV" tvg-logo="https://catcast.tv/assets/no-logo.svg" group-title="Sayfa 480",MusicTV
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36
 #EXTVLCOPT:http-referer=https://catcast.tv/
-https://example.com/?id=нтт.m3u8
-#EXTINF:-1 tvg-id="51660" tvg-name="Piconal" tvg-logo="https://catcast.tv/assets/no-logo.svg" group-title="Sayfa 50",Piconal
+https://example.com/?id=musicpartyTV.m3u8
+#EXTINF:-1 tvg-id="35340" tvg-name="Пятый канал (Кошинск)" tvg-logo="https://catcast.tv/assets/no-logo.svg" group-title="Sayfa 480",Пятый канал (Кошинск)
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36
 #EXTVLCOPT:http-referer=https://catcast.tv/
-https://example.com/?id=piconal.m3u8
+https://example.com/?id=pyatyj_kanal_koshinsk_.m3u8
+#EXTINF:-1 tvg-id="35339" tvg-name="Vadimx ™" tvg-logo="https://img.catcast.tv/logos/d03936421ceafd2f81fb043de12dae55.png" group-title="Sayfa 480",Vadimx ™
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36
+#EXTVLCOPT:http-referer=https://catcast.tv/
+https://example.com/?id=vadimx_.m3u8
 #EXTINF:-1 tvg-id="35338" tvg-name="tvoetoradio" tvg-logo="https://img.catcast.tv/logos/7cece4b23dc2dc19edfd6d208d652504.png" group-title="Sayfa 480",tvoetoradio
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36
 #EXTVLCOPT:http-referer=https://catcast.tv/
@@ -4879,19 +4895,19 @@ https://example.com/?id=jetix_2_0.m3u8
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36
 #EXTVLCOPT:http-referer=https://catcast.tv/
 https://example.com/?id=qtvua.m3u8
-#EXTINF:-1 tvg-id="35317" tvg-name="Ужасы HD" tvg-logo="https://catcast.tv/assets/no-logo.svg" group-title="Sayfa 480",Ужасы HD
+#EXTINF:-1 tvg-id="35317" tvg-name="Ужасы HD" tvg-logo="https://catcast.tv/assets/no-logo.svg" group-title="Sayfa 481",Ужасы HD
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36
 #EXTVLCOPT:http-referer=https://catcast.tv/
 https://example.com/?id=uzhasy_hd.m3u8
-#EXTINF:-1 tvg-id="35316" tvg-name="приключения" tvg-logo="https://catcast.tv/assets/no-logo.svg" group-title="Sayfa 480",приключения
+#EXTINF:-1 tvg-id="35316" tvg-name="приключения" tvg-logo="https://catcast.tv/assets/no-logo.svg" group-title="Sayfa 481",приключения
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36
 #EXTVLCOPT:http-referer=https://catcast.tv/
 https://example.com/?id=priklyucheniya_.m3u8
-#EXTINF:-1 tvg-id="35315" tvg-name="Nickelodeon classic" tvg-logo="https://catcast.tv/assets/no-logo.svg" group-title="Sayfa 480",Nickelodeon classic
+#EXTINF:-1 tvg-id="35315" tvg-name="Nickelodeon classic" tvg-logo="https://catcast.tv/assets/no-logo.svg" group-title="Sayfa 481",Nickelodeon classic
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36
 #EXTVLCOPT:http-referer=https://catcast.tv/
 https://example.com/?id=nickelodeon_classic.m3u8
-#EXTINF:-1 tvg-id="35314" tvg-name="NZTV" tvg-logo="https://img.catcast.tv/logos/5837b3bd6a3066a1801a00f9596e91c0.png" group-title="Sayfa 480",NZTV
+#EXTINF:-1 tvg-id="35314" tvg-name="NZTV" tvg-logo="https://img.catcast.tv/logos/5837b3bd6a3066a1801a00f9596e91c0.png" group-title="Sayfa 481",NZTV
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36
 #EXTVLCOPT:http-referer=https://catcast.tv/
 https://example.com/?id=nztv.m3u8
@@ -4975,19 +4991,3 @@ https://example.com/?id=kamen_tv.m3u8
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36
 #EXTVLCOPT:http-referer=https://catcast.tv/
 https://example.com/?id=stkonlain.m3u8
-#EXTINF:-1 tvg-id="35287" tvg-name="Shant Premium" tvg-logo="https://catcast.tv/assets/no-logo.svg" group-title="Sayfa 481",Shant Premium
-#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36
-#EXTVLCOPT:http-referer=https://catcast.tv/
-https://example.com/?id=shant_premium.m3u8
-#EXTINF:-1 tvg-id="35286" tvg-name="КЛП Владикавказ Алания" tvg-logo="https://img.catcast.tv/logos/3f68c1ae926f80704507d2fc70c1f729.png" group-title="Sayfa 481",КЛП Владикавказ Алания
-#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36
-#EXTVLCOPT:http-referer=https://catcast.tv/
-https://example.com/?id=klp_vladikavkaz_alaniya.m3u8
-#EXTINF:-1 tvg-id="35285" tvg-name="Алексей который наконец-то открыл свой телеканал" tvg-logo="https://img.catcast.tv/logos/bff6ee91c699e4d86371face814da3d7.png" group-title="Sayfa 481",Алексей который наконец-то открыл свой телеканал
-#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36
-#EXTVLCOPT:http-referer=https://catcast.tv/
-https://example.com/?id=aleksej_kotoryj_nakonec_to_otk.m3u8
-#EXTINF:-1 tvg-id="35284" tvg-name="ужас тв" tvg-logo="https://img.catcast.tv/logos/8b66bb42baeebd126c24daafedfe42c4.png" group-title="Sayfa 481",ужас тв
-#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36
-#EXTVLCOPT:http-referer=https://catcast.tv/
-https://example.com/?id=uzhas_tv.m3u8
