@@ -1,94 +1,64 @@
 #EXTM3U
-#EXTINF:-1 tvg-logo="https://patronsports2.cfd/img/logos/besiktas.png" group-title="CANLI MAÇLAR - Trendyol Süper Lig",Beşiktaş - Ç.Rizespor [19:00]
+#EXTINF:-1 tvg-logo="https://patronsports2.cfd/img/logos/trabzonspor.png" group-title="CANLI MAÇLAR - Trendyol Süper Lig",Trabzonspor - Kocaelispor [20:00]
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/122.0.0.0 Safari/537.36
 #EXTVLCOPT:http-referrer=https://patronsports2.cfd/
 https://g1b.d72577a9dd0ec74.cfd/patron/mono.m3u8
-# İki logo: https://patronsports2.cfd/img/logos/besiktas.png | https://patronsports2.cfd/img/logos/rizespor.png
-#EXTINF:-1 tvg-logo="https://patronsports2.cfd/img/logos/besiktas.png" group-title="CANLI MAÇLAR - Trendyol Süper Lig | 2. Kanal",Beşiktaş - Ç.Rizespor [19:00]
+# İki logo: https://patronsports2.cfd/img/logos/trabzonspor.png | https://patronsports2.cfd/img/logos/kocaelispor.png
+#EXTINF:-1 tvg-logo="https://patronsports2.cfd/img/logos/trabzonspor.png" group-title="CANLI MAÇLAR - Trendyol Süper Lig | 2. Kanal",Trabzonspor - Kocaelispor [20:00]
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/122.0.0.0 Safari/537.36
 #EXTVLCOPT:http-referrer=https://patronsports2.cfd/
 https://g1b.d72577a9dd0ec74.cfd/https://t0k.d72577a9dd0ec74.cfd/hls/patron.m3u8/mono.m3u8
-# İki logo: https://patronsports2.cfd/img/logos/besiktas.png | https://patronsports2.cfd/img/logos/rizespor.png
-#EXTINF:-1 tvg-logo="https://patronsports2.cfd/img/logos/unionberlin.png" group-title="CANLI MAÇLAR - Almanya Bundesliga",Union Berlin - Hoffenheim [19:30]
+# İki logo: https://patronsports2.cfd/img/logos/trabzonspor.png | https://patronsports2.cfd/img/logos/kocaelispor.png
+#EXTINF:-1 tvg-logo="https://patronsports2.cfd/img/logos/imisli.png" group-title="CANLI MAÇLAR - Azerbaycan Premier Ligi",Imisli - Sabah Bakü [13:30]
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/122.0.0.0 Safari/537.36
 #EXTVLCOPT:http-referrer=https://patronsports2.cfd/
-https://g1b.d72577a9dd0ec74.cfd/ex9/mono.m3u8
-# İki logo: https://patronsports2.cfd/img/logos/unionberlin.png | https://patronsports2.cfd/img/logos/hoffenheim.png
-#EXTINF:-1 tvg-logo="https://patronsports2.cfd/img/logos/arsenal.png" group-title="CANLI MAÇLAR - İngiltere Premier Lig",Arsenal - Manchester Utd [19:30]
+https://g1b.d72577a9dd0ec74.cfd/cbc/mono.m3u8
+# İki logo: https://patronsports2.cfd/img/logos/imisli.png | https://patronsports2.cfd/img/logos/sabahbaku.png
+#EXTINF:-1 tvg-logo="https://patronsports2.cfd/img/logos/mardin.png" group-title="CANLI MAÇLAR - Trendyol 1. Lig",Mardin 1969 - Pendikspor [17:00]
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/122.0.0.0 Safari/537.36
+#EXTVLCOPT:http-referrer=https://patronsports2.cfd/
+https://g1b.d72577a9dd0ec74.cfd/trtspor/mono.m3u8
+# İki logo: https://patronsports2.cfd/img/logos/mardin.png | https://patronsports2.cfd/img/logos/pendikspor.png
+#EXTINF:-1 tvg-logo="https://patronsports2.cfd/img/logos/safabaku.png" group-title="CANLI MAÇLAR - Azerbaycan Premier Ligi",Safa Bakü - Karabağ [17:00]
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/122.0.0.0 Safari/537.36
+#EXTVLCOPT:http-referrer=https://patronsports2.cfd/
+https://g1b.d72577a9dd0ec74.cfd/cbc/mono.m3u8
+# İki logo: https://patronsports2.cfd/img/logos/safabaku.png | https://patronsports2.cfd/img/logos/karabag.png
+#EXTINF:-1 tvg-logo="https://patronsports2.cfd/img/logos/emlakkonutgelisim.png" group-title="CANLI MAÇLAR - Kadinlar Basketbol 1. Ligi",Emlak Konut Gelişim - Fenerbahçe Gelişim [18:00]
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/122.0.0.0 Safari/537.36
+#EXTVLCOPT:http-referrer=https://patronsports2.cfd/
+https://g1b.d72577a9dd0ec74.cfd/htspor/mono.m3u8
+# İki logo: https://patronsports2.cfd/img/logos/emlakkonutgelisim.png | https://patronsports2.cfd/img/logos/fenerbahce.png
+#EXTINF:-1 tvg-logo="https://patronsports2.cfd/img/logos/manisa.png" group-title="CANLI MAÇLAR - Trendyol 1. Lig",Manisa FK - Sarıyer [20:00]
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/122.0.0.0 Safari/537.36
+#EXTVLCOPT:http-referrer=https://patronsports2.cfd/
+https://g1b.d72577a9dd0ec74.cfd/trtspor/mono.m3u8
+# İki logo: https://patronsports2.cfd/img/logos/manisa.png | https://patronsports2.cfd/img/logos/sariyer.png
+#EXTINF:-1 tvg-logo="https://patronsports2.cfd/img/logos/alittihad.png" group-title="CANLI MAÇLAR - Suudi Arabistan Pro Lig",Al Ittihad - Al Shabab [20:00]
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/122.0.0.0 Safari/537.36
+#EXTVLCOPT:http-referrer=https://patronsports2.cfd/
+https://g1b.d72577a9dd0ec74.cfd/htspor/mono.m3u8
+# İki logo: https://patronsports2.cfd/img/logos/alittihad.png | https://patronsports2.cfd/img/logos/alshabab.png
+#EXTINF:-1 tvg-logo="https://patronsports2.cfd/img/logos/rioave.png" group-title="CANLI MAÇLAR - Portekiz Liga NOS",Rio Ave - Benfica [21:45]
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/122.0.0.0 Safari/537.36
+#EXTVLCOPT:http-referrer=https://patronsports2.cfd/
+https://g1b.d72577a9dd0ec74.cfd/b4/mono.m3u8
+# İki logo: https://patronsports2.cfd/img/logos/rioave.png | https://patronsports2.cfd/img/logos/benfica.png
+#EXTINF:-1 tvg-logo="https://patronsports2.cfd/img/logos/chelsea.png" group-title="CANLI MAÇLAR - İngiltere Premier Lig",Chelsea - Aston Villa [23:00]
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/122.0.0.0 Safari/537.36
 #EXTVLCOPT:http-referrer=https://patronsports2.cfd/
 https://g1b.d72577a9dd0ec74.cfd/b3/mono.m3u8
-# İki logo: https://patronsports2.cfd/img/logos/arsenal.png | https://patronsports2.cfd/img/logos/manchesterunited.png
-#EXTINF:-1 tvg-logo="https://patronsports2.cfd/img/logos/riviera.png" group-title="CANLI MAÇLAR - Fransa Kupasi",Riviera - Monaco [19:30]
-#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/122.0.0.0 Safari/537.36
-#EXTVLCOPT:http-referrer=https://patronsports2.cfd/
-https://g1b.d72577a9dd0ec74.cfd/b4/mono.m3u8
-# İki logo: https://patronsports2.cfd/img/logos/riviera.png | https://patronsports2.cfd/img/logos/monaco.png
-#EXTINF:-1 tvg-logo="https://patronsports2.cfd/img/logos/genoa.png" group-title="CANLI MAÇLAR - İtalya Serie A",Genoa - Udinese [20:00]
-#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/122.0.0.0 Safari/537.36
-#EXTVLCOPT:http-referrer=https://patronsports2.cfd/
-https://g1b.d72577a9dd0ec74.cfd/ss2/mono.m3u8
-# İki logo: https://patronsports2.cfd/img/logos/genoa.png | https://patronsports2.cfd/img/logos/udinese.png
-#EXTINF:-1 tvg-logo="https://patronsports2.cfd/img/logos/erokspor.png" group-title="CANLI MAÇLAR - Basketbol Süper Ligi",Esenler Erokspor - Beşiktaş Fuzul [20:30]
-#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/122.0.0.0 Safari/537.36
-#EXTVLCOPT:http-referrer=https://patronsports2.cfd/
-https://g1b.d72577a9dd0ec74.cfd/b5/mono.m3u8
-# İki logo: https://patronsports2.cfd/img/logos/erokspor.png | https://patronsports2.cfd/img/logos/besiktas.png
-#EXTINF:-1 tvg-logo="https://patronsports2.cfd/img/logos/alaves.png" group-title="CANLI MAÇLAR - İspanya La Liga",Alaves - Elche [20:30]
-#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/122.0.0.0 Safari/537.36
-#EXTVLCOPT:http-referrer=https://patronsports2.cfd/
-https://g1b.d72577a9dd0ec74.cfd/ex10/mono.m3u8
-# İki logo: https://patronsports2.cfd/img/logos/alaves.png | https://patronsports2.cfd/img/logos/elche.png
-#EXTINF:-1 tvg-logo="https://patronsports2.cfd/img/logos/getafe.png" group-title="CANLI MAÇLAR - İspanya La Liga",Getafe - Levante [20:30]
+# İki logo: https://patronsports2.cfd/img/logos/chelsea.png | https://patronsports2.cfd/img/logos/aston-villa.png
+#EXTINF:-1 tvg-logo="https://patronsports2.cfd/img/logos/athleticbilbao.png" group-title="CANLI MAÇLAR - İspanya La Liga",Athletic Bilbao - Real Betis [23:00]
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/122.0.0.0 Safari/537.36
 #EXTVLCOPT:http-referrer=https://patronsports2.cfd/
 https://g1b.d72577a9dd0ec74.cfd/ss/mono.m3u8
-# İki logo: https://patronsports2.cfd/img/logos/getafe.png | https://patronsports2.cfd/img/logos/levante.png
-#EXTINF:-1 tvg-logo="https://patronsports2.cfd/img/logos/zaragoza.png" group-title="CANLI MAÇLAR - İspanya Basketbol Ligi",Zaragoza - Real Madrid [21:00]
-#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/122.0.0.0 Safari/537.36
-#EXTVLCOPT:http-referrer=https://patronsports2.cfd/
-https://g1b.d72577a9dd0ec74.cfd/smarts/mono.m3u8
-# İki logo: https://patronsports2.cfd/img/logos/zaragoza.png | https://patronsports2.cfd/img/logos/realmadrid.png
-#EXTINF:-1 tvg-logo="https://patronsports2.cfd/img/logos/schalke-04.png" group-title="CANLI MAÇLAR - Almanya Bundesliga",Schalke 04 - Monchengladbach [21:30]
-#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/122.0.0.0 Safari/537.36
-#EXTVLCOPT:http-referrer=https://patronsports2.cfd/
-https://g1b.d72577a9dd0ec74.cfd/ex11/mono.m3u8
-# İki logo: https://patronsports2.cfd/img/logos/schalke-04.png | https://patronsports2.cfd/img/logos/m-gladbach.png
-#EXTINF:-1 tvg-logo="https://patronsports2.cfd/img/logos/psv.png" group-title="CANLI MAÇLAR - Hollanda Eredivisie",PSV - Zwolle [22:00]
-#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/122.0.0.0 Safari/537.36
-#EXTVLCOPT:http-referrer=https://patronsports2.cfd/
-https://g1b.d72577a9dd0ec74.cfd/ex12/mono.m3u8
-# İki logo: https://patronsports2.cfd/img/logos/psv.png | https://patronsports2.cfd/img/logos/zwolle.png
-#EXTINF:-1 tvg-logo="https://patronsports2.cfd/img/logos/atalanta.png" group-title="CANLI MAÇLAR - İtalya Serie A",Atalanta - Napoli [22:45]
-#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/122.0.0.0 Safari/537.36
-#EXTVLCOPT:http-referrer=https://patronsports2.cfd/
-https://g1b.d72577a9dd0ec74.cfd/ex13/mono.m3u8
-# İki logo: https://patronsports2.cfd/img/logos/atalanta.png | https://patronsports2.cfd/img/logos/napoli.png
-#EXTINF:-1 tvg-logo="https://patronsports2.cfd/img/logos/deportivo.png" group-title="CANLI MAÇLAR - İspanya La Liga",Deportivo - Real Madrid [23:00]
-#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/122.0.0.0 Safari/537.36
-#EXTVLCOPT:http-referrer=https://patronsports2.cfd/
-https://g1b.d72577a9dd0ec74.cfd/ss/mono.m3u8
-# İki logo: https://patronsports2.cfd/img/logos/deportivo.png | https://patronsports2.cfd/img/logos/realmadrid.png
-#EXTINF:-1 tvg-logo="https://patronsports2.cfd/img/logos/clevelandcavaliers.png" group-title="CANLI MAÇLAR - NCAA",Virginia Cavaliers - Uconn [23:00]
-#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/122.0.0.0 Safari/537.36
-#EXTVLCOPT:http-referrer=https://patronsports2.cfd/
-https://g1b.d72577a9dd0ec74.cfd/ex14/mono.m3u8
-# İki logo: https://patronsports2.cfd/img/logos/clevelandcavaliers.png | https://patronsports2.cfd/img/logos/uconn.png
-#EXTINF:-1 tvg-logo="https://patronsports2.cfd/img/logos/castellon.png" group-title="CANLI MAÇLAR - İspanya La Liga 2",Castellon - Granada [23:00]
-#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/122.0.0.0 Safari/537.36
-#EXTVLCOPT:http-referrer=https://patronsports2.cfd/
-https://g1b.d72577a9dd0ec74.cfd/ex15/mono.m3u8
-# İki logo: https://patronsports2.cfd/img/logos/castellon.png | https://patronsports2.cfd/img/logos/granada.png
-#EXTINF:-1 tvg-logo="https://patronsports2.cfd/img/logos/lens.png" group-title="CANLI MAÇLAR - Fransa Kupasi",Lens - Reipertswiller [23:00]
+# İki logo: https://patronsports2.cfd/img/logos/athleticbilbao.png | https://patronsports2.cfd/img/logos/realbetis.png
+#EXTINF:-1 tvg-logo="https://patronsports2.cfd/img/logos/famalicao.png" group-title="CANLI MAÇLAR - Portekiz Liga NOS",Famalicao - Porto [23:45]
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/122.0.0.0 Safari/537.36
 #EXTVLCOPT:http-referrer=https://patronsports2.cfd/
 https://g1b.d72577a9dd0ec74.cfd/b4/mono.m3u8
-# İki logo: https://patronsports2.cfd/img/logos/lens.png | https://patronsports2.cfd/img/logos/reipertswiller.png
-#EXTINF:-1 tvg-logo="https://patronsports2.cfd/img/logos/torontoraptors.png" group-title="CANLI MAÇLAR - NBA",Toronto Raptors - Houston Rockets [23:30]
-#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/122.0.0.0 Safari/537.36
-#EXTVLCOPT:http-referrer=https://patronsports2.cfd/
-https://g1b.d72577a9dd0ec74.cfd/ss2/mono.m3u8
-# İki logo: https://patronsports2.cfd/img/logos/torontoraptors.png | https://patronsports2.cfd/img/logos/houstonrockets.png
+# İki logo: https://patronsports2.cfd/img/logos/famalicao.png | https://patronsports2.cfd/img/logos/porto.png
 #EXTINF:-1 tvg-logo="https://patronsports1.cfd/img/beinsports1.png" group-title="7/24 KANALLAR",BEIN SPORTS 1
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/122.0.0.0 Safari/537.36
 #EXTVLCOPT:http-referrer=https://patronsports2.cfd/
