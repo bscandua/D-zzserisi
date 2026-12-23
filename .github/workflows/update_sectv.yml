@@ -1,0 +1,68 @@
+yaml_content = """name: Update SecTV M3U
+
+on:
+  schedule:
+    - cron: '0 */4 * * *'   # Her 4 saatte bir çalışır
+  workflow_dispatch:        # Manuel tetikleme sağlar
+
+permissions:
+  contents: write
+
+concurrency:
+  group: sectv-update
+  cancel-in-progress: true
+
+jobs:
+  update:
+    runs-on: ubuntu-latest
+
+    steps:
+      - name: Checkout repo
+        uses: actions/checkout@v4
+        with: 
+          fetch-depth: 0   # pull --rebase için tüm geçmişi çeker
+
+      - name: Setup Python
+        uses: actions/setup-python@v4
+        with:
+          python-version: '3.10'
+
+      - name: Install dependencies
+        run: pip install requests cryptography
+
+      - name: Generate M3U playlist
+        run: python SecTV.py
+
+      - name: Show file info
+        run: |
+          echo "Generated file:"
+          ls -la SecTV.m3u || echo "SecTV.m3u dosyası bulunamadı!"
+          echo ""
+          echo "First 10 lines:"
+          head -10 SecTV.m3u || true
+
+      - name: Commit and push changes
+        run: |
+          git config user.email "github-actions[bot]@users.noreply.github.com"
+          git config user.name "github-actions[bot]"
+
+          # Eğer üretilen dosya SecTV.m3u ise ekleme yapıyoruz
+          git add SecTV.m3u || true
+
+          if git diff --cached --quiet; then
+            echo "No changes to commit"
+            exit 0
+          fi
+
+          git commit -m "📺 Update SecTV.m3u - $(date '+%Y-%m-%d %H:%M')"
+
+          # Çakışmaları önlemek için rebase ile çekip tekrar push ediyoruz
+          git pull --rebase origin main
+          git push origin main
+"""
+
+# Oluşturulan şablonu yerel çalışma alanına kaydetme
+with open("update_sectv.yml", "w", encoding="utf-8") as f:
+    f.write(yaml_content)
+
+print("update_sectv.yml başarıyla oluşturuldu!")
